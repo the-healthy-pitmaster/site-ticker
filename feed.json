@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T20:56:47Z",
+  "generatedAt": "2026-11-28T19:47:13Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,30 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "tilvids",
+      "platformLabel": "TILvids",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
+      "displayName": "The Healthy Pitmaster",
+      "id": "til-6PsLUGoGiV9isoaHmht6Eu",
+      "publishedAt": "2026-11-28T06:32:38.674000-07:00",
+      "text": "Did you know chlorogenic acids, found in green coffee beans and Yerba mate, can help reduce belly fat? A study showed participants had 9x more fat loss and no major side effects. Belly fat and insulin resistance travel\u2026",
+      "url": "https://tilvids.com/videos/watch/2f1e2696-37af-461d-8334-cc57998e1ae4",
+      "source": "tilvids"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117690980221528275",
+      "publishedAt": "2026-11-27T16:24:01.898000-07:00",
+      "text": "Wilhelm Ebstein was born on this day in 1836. Doctors know the name from Ebstein's anomaly, a rare heart defect.Fewer know that in 1882 he wrote a book on treating obesity by cutting bread, potatoes and sugar and\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117690980221528275",
+      "source": "mastodon"
+    },
     {
       "platform": "tilvids",
       "platformLabel": "TILvids",
@@ -274,30 +298,6 @@
       "text": "Live now: Pao Tovar (in Spanish) on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117646299256372768",
       "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117645533227649268",
-      "publishedAt": "2026-11-19T15:46:15.688000-07:00",
-      "text": "Pie season is almost here, and if you watch your blood sugar that can feel like a minefield.Good news. These are the three sweeteners I keep in my kitchen:1. Stevia, from the leaves of a plant. Zero calories. 2. Monk\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117645533227649268",
-      "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-rwKMlJX5Y6Q",
-      "publishedAt": "2026-11-19T12:09:08-07:00",
-      "text": "Why do your gut and your mood seem to move together? Today Dr. Dieter, a double board-certified physician in internal medicine and pediatrics, talks about how your gut, your immune system and your mood are connected\u2026",
-      "url": "https://www.youtube.com/watch?v=rwKMlJX5Y6Q",
-      "source": "youtube-rss"
     }
   ]
 }

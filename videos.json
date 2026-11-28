@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T20:56:55Z",
+  "generatedAt": "2026-11-28T19:47:20Z",
   "timezone": "America/Denver",
   "spots": [
     {
@@ -18,12 +18,12 @@
       "spot": 2,
       "dayOffset": 1,
       "platform": "peertube",
-      "title": "Happy Thanksgiving! A message from me, to you.",
-      "url": "https://peertube.wtf/w/2AQpLdVXksbBBtiMpMYJzj",
-      "embedUrl": "https://peertube.wtf/videos/embed/2AQpLdVXksbBBtiMpMYJzj",
-      "thumbUrl": "https://peertube.wtf/lazy-static/thumbnails/ab26a841-7afc-4503-b5cb-8579adb662ee.jpg",
+      "title": "Are We Putting Our Kids at Risk of Type 2 Diabetes?",
+      "url": "https://peertube.wtf/w/uNCSVQmxVfZ2rcnJUF995W",
+      "embedUrl": "https://peertube.wtf/videos/embed/uNCSVQmxVfZ2rcnJUF995W",
+      "thumbUrl": "https://peertube.wtf/lazy-static/thumbnails/b185e4a1-9997-4105-9d27-110773175813.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-11-26T13:23:19.922Z",
+      "publishedAt": "2026-11-27T13:29:27.970Z",
       "fallback": false,
       "channelUrl": "https://peertube.wtf/c/therealjimbbq_channel",
       "source": "peertube"
