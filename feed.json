@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:47:13Z",
+  "generatedAt": "2026-11-29T20:13:55Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,42 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-Ujan2gWASQ8",
+      "publishedAt": "2026-11-29T07:04:39-07:00",
+      "text": "Your own gut has been making GLP-1 all along, and it's all over the news right now. Tonight Dr. Nick, a family physician in Denver, explains what GLP-1 actually does, why hunger signals matter, and how working with\u2026",
+      "url": "https://www.youtube.com/watch?v=Ujan2gWASQ8",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "tilvids",
+      "platformLabel": "TILvids",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
+      "displayName": "The Healthy Pitmaster",
+      "id": "til-3TS8kHK51251QJz3hPosth",
+      "publishedAt": "2026-11-29T06:24:43.982000-07:00",
+      "text": "Yerba mate contains theobromine, a compound shown to improve lipid profiles, reduce inflammation, and enhance vascular function. A delicious way to support your heart health naturally! Heart health and insulin\u2026",
+      "url": "https://tilvids.com/videos/watch/177019e6-9b09-475d-a965-b14a59e0bc36",
+      "source": "tilvids"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117696485371834984",
+      "publishedAt": "2026-11-28T15:44:03.720000-07:00",
+      "text": "If you take metformin and your feet have started to burn or go numb, ask your doctor to check your B12.A 2023 systematic review in Current Diabetes Reviews found metformin can lower vitamin B12 over time. Low B12 hurts\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117696485371834984",
+      "source": "mastodon"
+    },
     {
       "platform": "tilvids",
       "platformLabel": "TILvids",
@@ -261,42 +297,6 @@
       "publishedAt": "2026-11-20T16:20:07.610000-07:00",
       "text": "Good news if you love meat and veggies: carbs are not an essential nutrient.Essential means your body can't make it, so it must come from food. That list: 1. Protein, for amino acids that rebuild muscle. 2. Fats like\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117651328698013621",
-      "source": "mastodon"
-    },
-    {
-      "platform": "tilvids",
-      "platformLabel": "TILvids",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
-      "displayName": "The Healthy Pitmaster",
-      "id": "til-g5svysoWu2zhVMvjBftuTN",
-      "publishedAt": "2026-11-20T06:24:52.101000-07:00",
-      "text": "We often think vaping is harmless, but recent research links it to insulin resistance, a risk factor for diabetes, heart disease, and more. Let's dive into the facts and rethink what \"safe\" really means when it comes\u2026",
-      "url": "https://tilvids.com/videos/watch/7a186462-ae35-4a4f-a497-e47f3b26b1a4",
-      "source": "tilvids"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-sk1QycCA_9M",
-      "publishedAt": "2026-11-19T23:54:39-07:00",
-      "text": "Why do your gut and your mood seem to move together? Today Dr. Dieter, a double board-certified physician in internal medicine and pediatrics, talks about how your gut, your immune system and your mood are connected\u2026",
-      "url": "https://www.youtube.com/watch?v=sk1QycCA_9M",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117646299256372768",
-      "publishedAt": "2026-11-19T19:01:04.413000-07:00",
-      "text": "Live now: Pao Tovar (in Spanish) on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117646299256372768",
       "source": "mastodon"
     }
   ]

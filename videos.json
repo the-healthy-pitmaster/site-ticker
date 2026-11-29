@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-11-28T19:47:20Z",
+  "generatedAt": "2026-11-29T20:14:06Z",
   "timezone": "America/Denver",
   "spots": [
     {
       "spot": 1,
       "dayOffset": 0,
       "platform": "youtube",
-      "title": "Llamada de Ciencia de Pao - 26/11/2026",
-      "url": "https://www.youtube.com/watch?v=Pgx0VMiHKF0",
-      "embedUrl": "https://www.youtube.com/embed/Pgx0VMiHKF0",
-      "thumbUrl": "https://i1.ytimg.com/vi/Pgx0VMiHKF0/hqdefault.jpg",
+      "title": "Dr. Nick \u00b7 Feel Great Live",
+      "url": "https://www.youtube.com/watch?v=Ujan2gWASQ8",
+      "embedUrl": "https://www.youtube.com/embed/Ujan2gWASQ8",
+      "thumbUrl": "https://i2.ytimg.com/vi/Ujan2gWASQ8/hqdefault.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-11-26T14:08:05+00:00",
-      "fallback": true
+      "publishedAt": "2026-11-29T14:04:39+00:00",
+      "fallback": false
     },
     {
       "spot": 2,
       "dayOffset": 1,
       "platform": "peertube",
-      "title": "Are We Putting Our Kids at Risk of Type 2 Diabetes?",
-      "url": "https://peertube.wtf/w/uNCSVQmxVfZ2rcnJUF995W",
-      "embedUrl": "https://peertube.wtf/videos/embed/uNCSVQmxVfZ2rcnJUF995W",
-      "thumbUrl": "https://peertube.wtf/lazy-static/thumbnails/b185e4a1-9997-4105-9d27-110773175813.jpg",
+      "title": "Chlorogenic Acids: Nature's Fat Fighter",
+      "url": "https://peertube.wtf/w/hrJkqH1VaKTdznF95axNPp",
+      "embedUrl": "https://peertube.wtf/videos/embed/hrJkqH1VaKTdznF95axNPp",
+      "thumbUrl": "https://peertube.wtf/lazy-static/thumbnails/9a559c1f-42fe-4cf1-b480-668c869a9fcf.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-11-27T13:29:27.970Z",
+      "publishedAt": "2026-11-28T13:32:25.900Z",
       "fallback": false,
       "channelUrl": "https://peertube.wtf/c/therealjimbbq_channel",
       "source": "peertube"
