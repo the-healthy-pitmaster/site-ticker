@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-11-29T20:14:06Z",
+  "generatedAt": "2026-12-01T01:35:17Z",
   "timezone": "America/Denver",
   "spots": [
     {
       "spot": 1,
       "dayOffset": 0,
       "platform": "youtube",
-      "title": "Dr. Nick \u00b7 Feel Great Live",
-      "url": "https://www.youtube.com/watch?v=Ujan2gWASQ8",
-      "embedUrl": "https://www.youtube.com/embed/Ujan2gWASQ8",
-      "thumbUrl": "https://i2.ytimg.com/vi/Ujan2gWASQ8/hqdefault.jpg",
+      "title": "Insulin Resistance & Stroke with Trent Tueller and Dr. Eric Akin",
+      "url": "https://www.youtube.com/watch?v=mivg_bjxOuk",
+      "embedUrl": "https://www.youtube.com/embed/mivg_bjxOuk",
+      "thumbUrl": "https://i2.ytimg.com/vi/mivg_bjxOuk/hqdefault.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-11-29T14:04:39+00:00",
+      "publishedAt": "2026-12-01T01:27:47+00:00",
       "fallback": false
     },
     {
       "spot": 2,
       "dayOffset": 1,
-      "platform": "peertube",
-      "title": "Chlorogenic Acids: Nature's Fat Fighter",
-      "url": "https://peertube.wtf/w/hrJkqH1VaKTdznF95axNPp",
-      "embedUrl": "https://peertube.wtf/videos/embed/hrJkqH1VaKTdznF95axNPp",
-      "thumbUrl": "https://peertube.wtf/lazy-static/thumbnails/9a559c1f-42fe-4cf1-b480-668c869a9fcf.jpg",
+      "platform": "tilvids",
+      "title": "Can Yerba Mate Support Your Heart?",
+      "url": "https://tilvids.com/videos/watch/177019e6-9b09-475d-a965-b14a59e0bc36",
+      "embedUrl": "https://tilvids.com/videos/embed/3TS8kHK51251QJz3hPosth",
+      "thumbUrl": "https://tilvids.com/lazy-static/thumbnails/49b8dd1c-2ab3-4fdc-8933-7ca7c970d6ea.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-11-28T13:32:25.900Z",
+      "publishedAt": "2026-11-29T13:24:43.982Z",
       "fallback": false,
       "channelUrl": "https://peertube.wtf/c/therealjimbbq_channel",
-      "source": "peertube"
+      "source": "tilvids-fill"
     },
     {
       "spot": 3,
