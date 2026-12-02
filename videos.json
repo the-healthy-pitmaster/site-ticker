@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-01T01:35:17Z",
+  "generatedAt": "2026-12-02T10:31:50Z",
   "timezone": "America/Denver",
   "spots": [
     {
       "spot": 1,
       "dayOffset": 0,
       "platform": "youtube",
-      "title": "Insulin Resistance & Stroke with Trent Tueller and Dr. Eric Akin",
-      "url": "https://www.youtube.com/watch?v=mivg_bjxOuk",
-      "embedUrl": "https://www.youtube.com/embed/mivg_bjxOuk",
-      "thumbUrl": "https://i2.ytimg.com/vi/mivg_bjxOuk/hqdefault.jpg",
+      "title": "Reclaim Your Health with Dr. Dieter",
+      "url": "https://www.youtube.com/watch?v=vsB_z39rA64",
+      "embedUrl": "https://www.youtube.com/embed/vsB_z39rA64",
+      "thumbUrl": "https://i3.ytimg.com/vi/vsB_z39rA64/hqdefault.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-12-01T01:27:47+00:00",
-      "fallback": false
+      "publishedAt": "2026-12-01T14:12:37+00:00",
+      "fallback": true
     },
     {
       "spot": 2,
       "dayOffset": 1,
-      "platform": "tilvids",
-      "title": "Can Yerba Mate Support Your Heart?",
-      "url": "https://tilvids.com/videos/watch/177019e6-9b09-475d-a965-b14a59e0bc36",
-      "embedUrl": "https://tilvids.com/videos/embed/3TS8kHK51251QJz3hPosth",
-      "thumbUrl": "https://tilvids.com/lazy-static/thumbnails/49b8dd1c-2ab3-4fdc-8933-7ca7c970d6ea.jpg",
+      "platform": "peertube",
+      "title": "Four hours of sleep for six nights. Here is what it did to blood sugar",
+      "url": "https://peertube.wtf/w/9MxeUeneKeYgrWZvNxtN1k",
+      "embedUrl": "https://peertube.wtf/videos/embed/9MxeUeneKeYgrWZvNxtN1k",
+      "thumbUrl": "https://peertube.wtf/lazy-static/thumbnails/8807e34c-760c-4e51-ab9f-6af1a170f154.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-11-29T13:24:43.982Z",
+      "publishedAt": "2026-12-01T19:24:02.535Z",
       "fallback": false,
       "channelUrl": "https://peertube.wtf/c/therealjimbbq_channel",
-      "source": "tilvids-fill"
+      "source": "peertube"
     },
     {
       "spot": 3,

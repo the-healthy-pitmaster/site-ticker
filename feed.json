@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:35:07Z",
+  "generatedAt": "2026-12-02T10:31:23Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,54 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117714243317863352",
+      "publishedAt": "2026-12-01T19:00:08.474000-07:00",
+      "text": "Live now: Trent on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117714243317863352",
+      "source": "mastodon"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117713633472995104",
+      "publishedAt": "2026-12-01T16:25:02.977000-07:00",
+      "text": "First of December. Most people wait for January to commit to anything.Tiger Woods took golf seriously as a kid. Michael Jordan really locked in as a teenager. Talent mattered, but the turn came when each of them\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117713633472995104",
+      "source": "mastodon"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-vsB_z39rA64",
+      "publishedAt": "2026-12-01T07:12:37-07:00",
+      "text": "Why do so many of us feel tired and hungry no matter how much we eat? Tonight Dr. Dieter, a double board-certified physician in internal medicine and pediatrics, walks through the science in plain English: how insulin\u2026",
+      "url": "https://www.youtube.com/watch?v=vsB_z39rA64",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "tilvids",
+      "platformLabel": "TILvids",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
+      "displayName": "The Healthy Pitmaster",
+      "id": "til-exiqodRbPKNrKjdUkytyvS",
+      "publishedAt": "2026-12-01T06:33:47.940000-07:00",
+      "text": "Nearly half of kidney failure patients also have metabolic syndrome, a dangerous mix of health conditions. Learn how small, sustainable changes can reverse it. Metabolic syndrome is driven by insulin resistance, and\u2026",
+      "url": "https://tilvids.com/videos/watch/6da5985b-e28b-4713-bc59-29c7dce5815c",
+      "source": "tilvids"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -70,18 +118,6 @@
       "text": "Two groups of adults with fatty liver lost about the same weight in two weeks, around 10 pounds on low carb and 9 on low calorie. If you only looked at the scale, you'd call it a tie.Inside the liver it wasn't close.\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117705750602269552",
       "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-vsB_z39rA64",
-      "publishedAt": "2026-11-30T06:59:57-07:00",
-      "text": "Why do so many of us feel tired and hungry no matter how much we eat? Tonight Dr. Dieter, a double board-certified physician in internal medicine and pediatrics, walks through the science in plain English: how insulin\u2026",
-      "url": "https://www.youtube.com/watch?v=vsB_z39rA64",
-      "source": "youtube-rss"
     },
     {
       "platform": "tilvids",
@@ -262,42 +298,6 @@
       "text": "Does it feel like your body is on fire from the inside? Inflammation that won't quiet down, gut trouble, skin flare-ups, and anxiety can have more in common than you think. Tonight the Two Sista' Docs explain how\u2026",
       "url": "https://www.youtube.com/watch?v=KO070YorQik",
       "source": "youtube-rss"
-    },
-    {
-      "platform": "tilvids",
-      "platformLabel": "TILvids",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
-      "displayName": "The Healthy Pitmaster",
-      "id": "til-78Lx2qunoMbNLAti3oVo3v",
-      "publishedAt": "2026-11-25T06:26:21.720000-07:00",
-      "text": "Discover the powerful effects of chlorogenic acid in plain coffee on insulin sensitivity and metabolic health. These studies reveal surprising benefits, no sugar needed! Insulin resistance was my root problem. I\u2026",
-      "url": "https://tilvids.com/videos/watch/31ac7be4-d80e-4dd4-b3a0-0fc9ac5cee51",
-      "source": "tilvids"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117674607284031671",
-      "publishedAt": "2026-11-24T19:00:10.619000-07:00",
-      "text": "Live now: Trent on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117674607284031671",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117673927301329448",
-      "publishedAt": "2026-11-24T16:07:14.918000-07:00",
-      "text": "Good news for anyone who gets gout flares around the holidays: uric acid isn't the whole story.High insulin makes your kidneys hold on to uric acid instead of flushing it out. That's why insulin resistance and gout so\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117673927301329448",
-      "source": "mastodon"
     }
   ]
 }
