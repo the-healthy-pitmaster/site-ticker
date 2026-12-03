@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-02T10:31:50Z",
+  "generatedAt": "2026-12-03T14:51:16Z",
   "timezone": "America/Denver",
   "spots": [
     {
       "spot": 1,
       "dayOffset": 0,
       "platform": "youtube",
-      "title": "Reclaim Your Health with Dr. Dieter",
-      "url": "https://www.youtube.com/watch?v=vsB_z39rA64",
-      "embedUrl": "https://www.youtube.com/embed/vsB_z39rA64",
-      "thumbUrl": "https://i3.ytimg.com/vi/vsB_z39rA64/hqdefault.jpg",
+      "title": "Llamada de Ciencia de Pao - 03/12/2026",
+      "url": "https://www.youtube.com/watch?v=A8Cz9ypoTZI",
+      "embedUrl": "https://www.youtube.com/embed/A8Cz9ypoTZI",
+      "thumbUrl": "https://i2.ytimg.com/vi/A8Cz9ypoTZI/hqdefault.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-12-01T14:12:37+00:00",
-      "fallback": true
+      "publishedAt": "2026-12-03T14:13:46+00:00",
+      "fallback": false
     },
     {
       "spot": 2,
       "dayOffset": 1,
       "platform": "peertube",
-      "title": "Four hours of sleep for six nights. Here is what it did to blood sugar",
-      "url": "https://peertube.wtf/w/9MxeUeneKeYgrWZvNxtN1k",
-      "embedUrl": "https://peertube.wtf/videos/embed/9MxeUeneKeYgrWZvNxtN1k",
-      "thumbUrl": "https://peertube.wtf/lazy-static/thumbnails/8807e34c-760c-4e51-ab9f-6af1a170f154.jpg",
+      "title": "Why Is Your Morning Blood Sugar High?",
+      "url": "https://peertube.wtf/w/eukTeJMD3rCVzf3KhE62LM",
+      "embedUrl": "https://peertube.wtf/videos/embed/eukTeJMD3rCVzf3KhE62LM",
+      "thumbUrl": "https://peertube.wtf/lazy-static/thumbnails/f616bcac-1cb4-474f-bebe-19f8a9904729.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-12-01T19:24:02.535Z",
+      "publishedAt": "2026-12-02T13:23:28.713Z",
       "fallback": false,
       "channelUrl": "https://peertube.wtf/c/therealjimbbq_channel",
       "source": "peertube"

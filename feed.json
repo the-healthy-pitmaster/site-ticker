@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:31:23Z",
+  "generatedAt": "2026-12-03T14:51:07Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,102 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-A8Cz9ypoTZI",
+      "publishedAt": "2026-12-03T07:13:46-07:00",
+      "text": "\u00bfTu cuerpo te susurra se\u00f1ales antes de que lo hagan tus an\u00e1lisis? Hoy Pao Tovar explica en espa\u00f1ol lo que dice la ciencia sobre el sistema Feel Great: c\u00f3mo la insulina y el intestino afectan tu energ\u00eda, tu peso y tu\u2026",
+      "url": "https://www.youtube.com/watch?v=A8Cz9ypoTZI",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-0mXWgEpW7n8",
+      "publishedAt": "2026-12-03T07:07:25-07:00",
+      "text": "Insulin is often called the overworked CEO of your body. What happens when it never gets a break? Today Dr. Dieter, a double board-certified physician in internal medicine and pediatrics, explains in plain English how\u2026",
+      "url": "https://www.youtube.com/watch?v=0mXWgEpW7n8",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117719905701155171",
+      "publishedAt": "2026-12-02T19:00:09.600000-07:00",
+      "text": "Live now: Two Sista' Docs on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117719905701155171",
+      "source": "mastodon"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117719193452329591",
+      "publishedAt": "2026-12-02T15:59:01.513000-07:00",
+      "text": "Science is supposed to change its mind when the evidence changes. That's the good part. The hard part is when nobody says so out loud.In this clip a doctor runs through a few: decades of fear about cholesterol, hormone\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117719193452329591",
+      "source": "mastodon"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-mivg_bjxOuk",
+      "publishedAt": "2026-12-02T08:26:38-07:00",
+      "text": "Insulin Resistance & Stroke. Trent Tueller sits down with special guest Dr. Eric Akin, a neurosurgeon, to talk about how blood sugar and insulin resistance tie into stroke risk, and what you can start doing about it\u2026",
+      "url": "https://www.youtube.com/watch?v=mivg_bjxOuk",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-mORy74CGmpE",
+      "publishedAt": "2026-12-02T07:02:29-07:00",
+      "text": "Weight showing up for the first time in your 40s or 50s? Hot flashes, mood swings, the \"menopause belly\"? The Two Sista' Docs talk about how shifting hormones make insulin resistance worse, for women and for men, and\u2026",
+      "url": "https://www.youtube.com/watch?v=mORy74CGmpE",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117717074661266536",
+      "publishedAt": "2026-12-02T07:00:11.348000-07:00",
+      "text": "If you've been told you have prediabetes, a 2023 review of three vitamin D trials is worth knowing about. Overall, vitamin D lowered the risk of moving on to type 2 diabetes by 15% and made a return to normal blood\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117717074661266536",
+      "source": "mastodon"
+    },
+    {
+      "platform": "tilvids",
+      "platformLabel": "TILvids",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
+      "displayName": "The Healthy Pitmaster",
+      "id": "til-sxgQKr472Lj1Jb1Rx1pns8",
+      "publishedAt": "2026-12-02T06:23:25.550000-07:00",
+      "text": "Did you know everyone gets a natural rise in blood sugar early in the morning? It's called the dawn phenomenon. Your body's wake-up hormones (cortisol, glucagon, adrenaline and growth hormone) tell your liver to\u2026",
+      "url": "https://tilvids.com/videos/watch/d6eb6c90-b199-4c98-95ae-8e687d79e217",
+      "source": "tilvids"
+    },
     {
       "platform": "mastodon",
       "platformLabel": "Mastodon",
@@ -58,18 +154,6 @@
       "text": "Nearly half of kidney failure patients also have metabolic syndrome, a dangerous mix of health conditions. Learn how small, sustainable changes can reverse it. Metabolic syndrome is driven by insulin resistance, and\u2026",
       "url": "https://tilvids.com/videos/watch/6da5985b-e28b-4713-bc59-29c7dce5815c",
       "source": "tilvids"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-mivg_bjxOuk",
-      "publishedAt": "2026-11-30T18:27:47-07:00",
-      "text": "Insulin Resistance & Stroke. Trent Tueller sits down with special guest Dr. Eric Akin, a neurosurgeon, to talk about how blood sugar and insulin resistance tie into stroke risk, and what you can start doing about it\u2026",
-      "url": "https://www.youtube.com/watch?v=mivg_bjxOuk",
-      "source": "youtube-rss"
     },
     {
       "platform": "mastodon",
@@ -214,90 +298,6 @@
       "text": "Live now: Pao Tovar (in Spanish) on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117685696303280829",
       "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117685188390327865",
-      "publishedAt": "2026-11-26T15:51:05.433000-07:00",
-      "text": "Happy Thanksgiving from Colorado.I recorded this a couple of years ago, and every word still holds. Most people find me when their health is already in a rough spot. My A1c was 12.2% when I finally changed how I eat\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117685188390327865",
-      "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-Pgx0VMiHKF0",
-      "publishedAt": "2026-11-26T07:08:05-07:00",
-      "text": "\u00bfPor qu\u00e9 tu cuerpo se siente cansado, con hambre y con antojos? Esta noche Pao Tovar explica la ciencia en palabras sencillas y comparte historias reales. Trae tus preguntas al chat. (English: Why does your body feel\u2026",
-      "url": "https://www.youtube.com/watch?v=Pgx0VMiHKF0",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "tilvids",
-      "platformLabel": "TILvids",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
-      "displayName": "The Healthy Pitmaster",
-      "id": "til-dqDRZSBKHLnn2Nhomm55iZ",
-      "publishedAt": "2026-11-26T06:23:19.344000-07:00",
-      "text": "Happy Thanksgiving! A message from me, to you. Today I want to thank every one of you who has trusted me on your health journey. Your trust means the world to me, and I promise to keep earning it with support\u2026",
-      "url": "https://tilvids.com/videos/watch/649ed903-3bd8-4fb1-b993-4cd0d0498c83",
-      "source": "tilvids"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117680269658710771",
-      "publishedAt": "2026-11-25T19:00:11.614000-07:00",
-      "text": "Live now: Two Sista' Docs on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117680269658710771",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117679626571908506",
-      "publishedAt": "2026-11-25T16:16:38.944000-07:00",
-      "text": "A 2024 meta-analysis in BMC Neurology found people with metabolic syndrome had about a 30% higher risk of Parkinson's disease. Belly fat and high blood pressure stood out most.We file blood sugar problems under heart\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117679626571908506",
-      "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-rU0gBSRfEts",
-      "publishedAt": "2026-11-25T10:16:39-07:00",
-      "text": "Tonight Trent Tueller shares what the science says about how everyday habits and nutrition connect to metabolic health. Join the live conversation and bring your questions. #TheHealthypitmaster #MetabolicHealth\u2026",
-      "url": "https://www.youtube.com/watch?v=rU0gBSRfEts",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-KO070YorQik",
-      "publishedAt": "2026-11-25T07:03:20-07:00",
-      "text": "Does it feel like your body is on fire from the inside? Inflammation that won't quiet down, gut trouble, skin flare-ups, and anxiety can have more in common than you think. Tonight the Two Sista' Docs explain how\u2026",
-      "url": "https://www.youtube.com/watch?v=KO070YorQik",
-      "source": "youtube-rss"
     }
   ]
 }
