@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:51:07Z",
+  "generatedAt": "2026-12-04T20:34:28Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -17,10 +17,46 @@
       "handle": "@therealjimbbq",
       "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
       "displayName": "The Healthy Pitmaster",
-      "id": "yt-A8Cz9ypoTZI",
-      "publishedAt": "2026-12-03T07:13:46-07:00",
-      "text": "\u00bfTu cuerpo te susurra se\u00f1ales antes de que lo hagan tus an\u00e1lisis? Hoy Pao Tovar explica en espa\u00f1ol lo que dice la ciencia sobre el sistema Feel Great: c\u00f3mo la insulina y el intestino afectan tu energ\u00eda, tu peso y tu\u2026",
-      "url": "https://www.youtube.com/watch?v=A8Cz9ypoTZI",
+      "id": "yt-0mXWgEpW7n8",
+      "publishedAt": "2026-12-03T23:46:51-07:00",
+      "text": "Insulin is often called the overworked CEO of your body. What happens when it never gets a break? Today Dr. Dieter, a double board-certified physician in internal medicine and pediatrics, explains in plain English how\u2026",
+      "url": "https://www.youtube.com/watch?v=0mXWgEpW7n8",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117725333993535734",
+      "publishedAt": "2026-12-03T18:00:38.790000-07:00",
+      "text": "Live now: Pao Tovar (in Spanish) on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117725333993535734",
+      "source": "mastodon"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117724769736080464",
+      "publishedAt": "2026-12-03T15:37:08.896000-07:00",
+      "text": "Good news for coffee drinkers.Coffee is a top source of chlorogenic acid in most diets. It's also in yerba mate and fruits like apples and blueberries. Here I cover a 2023 study (Gu et al., Int J Mol Sci) where it\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117724769736080464",
+      "source": "mastodon"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-mORy74CGmpE",
+      "publishedAt": "2026-12-03T08:44:07-07:00",
+      "text": "Weight showing up for the first time in your 40s or 50s? Hot flashes, mood swings, the \"menopause belly\"? The Two Sista' Docs talk about how shifting hormones make insulin resistance worse, for women and for men, and\u2026",
+      "url": "https://www.youtube.com/watch?v=mORy74CGmpE",
       "source": "youtube-rss"
     },
     {
@@ -29,10 +65,10 @@
       "handle": "@therealjimbbq",
       "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
       "displayName": "The Healthy Pitmaster",
-      "id": "yt-0mXWgEpW7n8",
-      "publishedAt": "2026-12-03T07:07:25-07:00",
-      "text": "Insulin is often called the overworked CEO of your body. What happens when it never gets a break? Today Dr. Dieter, a double board-certified physician in internal medicine and pediatrics, explains in plain English how\u2026",
-      "url": "https://www.youtube.com/watch?v=0mXWgEpW7n8",
+      "id": "yt-A8Cz9ypoTZI",
+      "publishedAt": "2026-12-03T07:13:46-07:00",
+      "text": "\u00bfTu cuerpo te susurra se\u00f1ales antes de que lo hagan tus an\u00e1lisis? Hoy Pao Tovar explica en espa\u00f1ol lo que dice la ciencia sobre el sistema Feel Great: c\u00f3mo la insulina y el intestino afectan tu energ\u00eda, tu peso y tu\u2026",
+      "url": "https://www.youtube.com/watch?v=A8Cz9ypoTZI",
       "source": "youtube-rss"
     },
     {
@@ -69,18 +105,6 @@
       "publishedAt": "2026-12-02T08:26:38-07:00",
       "text": "Insulin Resistance & Stroke. Trent Tueller sits down with special guest Dr. Eric Akin, a neurosurgeon, to talk about how blood sugar and insulin resistance tie into stroke risk, and what you can start doing about it\u2026",
       "url": "https://www.youtube.com/watch?v=mivg_bjxOuk",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-mORy74CGmpE",
-      "publishedAt": "2026-12-02T07:02:29-07:00",
-      "text": "Weight showing up for the first time in your 40s or 50s? Hot flashes, mood swings, the \"menopause belly\"? The Two Sista' Docs talk about how shifting hormones make insulin resistance worse, for women and for men, and\u2026",
-      "url": "https://www.youtube.com/watch?v=mORy74CGmpE",
       "source": "youtube-rss"
     },
     {
@@ -273,30 +297,6 @@
       "publishedAt": "2026-11-27T16:24:01.898000-07:00",
       "text": "Wilhelm Ebstein was born on this day in 1836. Doctors know the name from Ebstein's anomaly, a rare heart defect.Fewer know that in 1882 he wrote a book on treating obesity by cutting bread, potatoes and sugar and\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117690980221528275",
-      "source": "mastodon"
-    },
-    {
-      "platform": "tilvids",
-      "platformLabel": "TILvids",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
-      "displayName": "The Healthy Pitmaster",
-      "id": "til-vuNxfzi5fV5ShDMbhGaNmq",
-      "publishedAt": "2026-11-27T06:29:26.900000-07:00",
-      "text": "Type 2 diabetes in kids is climbing to levels nobody expected to see this soon. The habits we build at home are where protecting them starts. Insulin resistance sits at the root of type 2, and it can be reversed with\u2026",
-      "url": "https://tilvids.com/videos/watch/eede86fa-be37-43d4-bd4e-e0da37f42500",
-      "source": "tilvids"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117685696303280829",
-      "publishedAt": "2026-11-26T18:00:15.626000-07:00",
-      "text": "Live now: Pao Tovar (in Spanish) on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117685696303280829",
       "source": "mastodon"
     }
   ]

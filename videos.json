@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-03T14:51:16Z",
+  "generatedAt": "2026-12-04T20:34:46Z",
   "timezone": "America/Denver",
   "spots": [
     {
       "spot": 1,
       "dayOffset": 0,
       "platform": "youtube",
-      "title": "Llamada de Ciencia de Pao - 03/12/2026",
-      "url": "https://www.youtube.com/watch?v=A8Cz9ypoTZI",
-      "embedUrl": "https://www.youtube.com/embed/A8Cz9ypoTZI",
-      "thumbUrl": "https://i2.ytimg.com/vi/A8Cz9ypoTZI/hqdefault.jpg",
+      "title": "Reclaim Your Health with Dr. Dieter",
+      "url": "https://www.youtube.com/watch?v=0mXWgEpW7n8",
+      "embedUrl": "https://www.youtube.com/embed/0mXWgEpW7n8",
+      "thumbUrl": "https://i1.ytimg.com/vi/0mXWgEpW7n8/hqdefault.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-12-03T14:13:46+00:00",
-      "fallback": false
+      "publishedAt": "2026-12-04T06:46:51+00:00",
+      "fallback": true
     },
     {
       "spot": 2,
@@ -24,7 +24,7 @@
       "thumbUrl": "https://peertube.wtf/lazy-static/thumbnails/f616bcac-1cb4-474f-bebe-19f8a9904729.jpg",
       "previewUrl": "",
       "publishedAt": "2026-12-02T13:23:28.713Z",
-      "fallback": false,
+      "fallback": true,
       "channelUrl": "https://peertube.wtf/c/therealjimbbq_channel",
       "source": "peertube"
     },
