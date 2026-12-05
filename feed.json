@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:34:28Z",
+  "generatedAt": "2026-12-05T20:10:57Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,30 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-zk76JShwlF0",
+      "publishedAt": "2026-12-05T07:03:16-07:00",
+      "text": "Ever wonder why your blood sugar creeps up even when you think you eat pretty well? Tonight Dr. Nick, a family physician in Denver, goes down to the cell: how extra calories get stored as fat, why cells start turning\u2026",
+      "url": "https://www.youtube.com/watch?v=zk76JShwlF0",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117734061061871297",
+      "publishedAt": "2026-12-05T07:00:03.319000-07:00",
+      "text": "Six short nights can make your body handle sugar like it's years older.UChicago researchers put 11 healthy young men on four hours in bed for six nights. Evening cortisol rose and sugar handling got worse.Cortisol\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117734061061871297",
+      "source": "mastodon"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -273,30 +297,6 @@
       "publishedAt": "2026-11-28T15:44:03.720000-07:00",
       "text": "If you take metformin and your feet have started to burn or go numb, ask your doctor to check your B12.A 2023 systematic review in Current Diabetes Reviews found metformin can lower vitamin B12 over time. Low B12 hurts\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117696485371834984",
-      "source": "mastodon"
-    },
-    {
-      "platform": "tilvids",
-      "platformLabel": "TILvids",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
-      "displayName": "The Healthy Pitmaster",
-      "id": "til-6PsLUGoGiV9isoaHmht6Eu",
-      "publishedAt": "2026-11-28T06:32:38.674000-07:00",
-      "text": "Did you know chlorogenic acids, found in green coffee beans and Yerba mate, can help reduce belly fat? A study showed participants had 9x more fat loss and no major side effects. Belly fat and insulin resistance travel\u2026",
-      "url": "https://tilvids.com/videos/watch/2f1e2696-37af-461d-8334-cc57998e1ae4",
-      "source": "tilvids"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117690980221528275",
-      "publishedAt": "2026-11-27T16:24:01.898000-07:00",
-      "text": "Wilhelm Ebstein was born on this day in 1836. Doctors know the name from Ebstein's anomaly, a rare heart defect.Fewer know that in 1882 he wrote a book on treating obesity by cutting bread, potatoes and sugar and\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117690980221528275",
       "source": "mastodon"
     }
   ]
