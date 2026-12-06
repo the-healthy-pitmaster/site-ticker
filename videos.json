@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:11:11Z",
+  "generatedAt": "2026-12-06T20:11:36Z",
   "timezone": "America/Denver",
   "spots": [
     {
@@ -12,7 +12,7 @@
       "thumbUrl": "https://i3.ytimg.com/vi/zk76JShwlF0/hqdefault.jpg",
       "previewUrl": "",
       "publishedAt": "2026-12-05T14:03:16+00:00",
-      "fallback": false
+      "fallback": true
     },
     {
       "spot": 2,
