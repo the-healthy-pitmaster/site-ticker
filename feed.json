@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:41:00Z",
+  "generatedAt": "2026-12-08T23:22:58Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,54 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117753259691080043",
+      "publishedAt": "2026-12-08T16:22:31.057000-07:00",
+      "text": "Food gets most of the blame for blood sugar. Sleep deserves some of it too.A 2022 review in Sleep Medicine Reviews looked at trials where researchers cut people's sleep on purpose. Their insulin sensitivity went down.\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117753259691080043",
+      "source": "mastodon"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-5_KSTQM4cXE",
+      "publishedAt": "2026-12-08T08:15:18-07:00",
+      "text": "What does your body do with the food you eat, and why do so many of us feel tired and hungry even when we eat \"right\"? Tonight Dr. Dieter, a double board-certified physician in internal medicine and pediatrics\u2026",
+      "url": "https://www.youtube.com/watch?v=5_KSTQM4cXE",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-qrwscjxTWP0",
+      "publishedAt": "2026-12-07T19:40:09-07:00",
+      "text": "Living with Type 1 diabetes, or just wondering how to better support your metabolic health? Tonight Trent Tueller is joined by Yvette Oxford, RN, Diabetes Educator, for \"The Life-Changing Protocol for Type 1 Diabetics\u2026",
+      "url": "https://www.youtube.com/watch?v=qrwscjxTWP0",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-XcUBXEyTLhs",
+      "publishedAt": "2026-12-07T19:34:47-07:00",
+      "text": "Are you struggling with your metabolic health? Do you have type 2 diabetes, obesity, or heart disease, or love someone who does? Listen to Dr. Dieter explain how to Reclaim Your Health, and hear what the research says\u2026",
+      "url": "https://www.youtube.com/watch?v=XcUBXEyTLhs",
+      "source": "youtube-rss"
+    },
     {
       "platform": "mastodon",
       "platformLabel": "Mastodon",
@@ -45,18 +93,6 @@
       "publishedAt": "2026-12-07T07:39:07-07:00",
       "text": "Ever wonder why your blood sugar creeps up even when you think you eat pretty well? Tonight Dr. Nick, a family physician in Denver, goes down to the cell: how extra calories get stored as fat, why cells start turning\u2026",
       "url": "https://www.youtube.com/watch?v=zk76JShwlF0",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-5_KSTQM4cXE",
-      "publishedAt": "2026-12-07T07:12:34-07:00",
-      "text": "What does your body do with the food you eat, and why do so many of us feel tired and hungry even when we eat \"right\"? Tonight Dr. Dieter, a double board-certified physician in internal medicine and pediatrics\u2026",
-      "url": "https://www.youtube.com/watch?v=5_KSTQM4cXE",
       "source": "youtube-rss"
     },
     {
@@ -262,42 +298,6 @@
       "text": "Nearly half of kidney failure patients also have metabolic syndrome, a dangerous mix of health conditions. Learn how small, sustainable changes can reverse it. Metabolic syndrome is driven by insulin resistance, and\u2026",
       "url": "https://tilvids.com/videos/watch/6da5985b-e28b-4713-bc59-29c7dce5815c",
       "source": "tilvids"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117708345189118332",
-      "publishedAt": "2026-11-30T18:00:10.287000-07:00",
-      "text": "Live now: Dr. Dieter on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117708345189118332",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117707945194585799",
-      "publishedAt": "2026-11-30T16:18:26.769000-07:00",
-      "text": "Can the clock help with insulin resistance? In a 2018 Cell Metabolism trial, men with prediabetes ate all meals in a 6-hour window ending by 3 PM. After 5 weeks their insulin sensitivity and blood pressure improved\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117707945194585799",
-      "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-Ujan2gWASQ8",
-      "publishedAt": "2026-11-30T07:50:48-07:00",
-      "text": "Your own gut has been making GLP-1 all along, and it's all over the news right now. Tonight Dr. Nick, a family physician in Denver, explains what GLP-1 actually does, why hunger signals matter, and how working with\u2026",
-      "url": "https://www.youtube.com/watch?v=Ujan2gWASQ8",
-      "source": "youtube-rss"
     }
   ]
 }

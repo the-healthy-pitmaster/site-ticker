@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-08T01:41:09Z",
+  "generatedAt": "2026-12-08T23:23:10Z",
   "timezone": "America/Denver",
   "spots": [
     {
       "spot": 1,
       "dayOffset": 0,
       "platform": "youtube",
-      "title": "Dr. Nick \u00b7 Feel Great Live",
-      "url": "https://www.youtube.com/watch?v=zk76JShwlF0",
-      "embedUrl": "https://www.youtube.com/embed/zk76JShwlF0",
-      "thumbUrl": "https://i3.ytimg.com/vi/zk76JShwlF0/hqdefault.jpg",
+      "title": "Reclaim Your Health with Dr. Dieter",
+      "url": "https://www.youtube.com/watch?v=5_KSTQM4cXE",
+      "embedUrl": "https://www.youtube.com/embed/5_KSTQM4cXE",
+      "thumbUrl": "https://i2.ytimg.com/vi/5_KSTQM4cXE/hqdefault.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-12-07T14:39:07+00:00",
+      "publishedAt": "2026-12-08T15:15:18+00:00",
       "fallback": false
     },
     {
