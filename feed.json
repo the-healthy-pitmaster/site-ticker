@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:11:25Z",
+  "generatedAt": "2026-12-08T01:41:00Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -12,16 +12,76 @@
   ],
   "items": [
     {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117747982768088180",
+      "publishedAt": "2026-12-07T18:00:31.671000-07:00",
+      "text": "Live now: Dr. Dieter on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117747982768088180",
+      "source": "mastodon"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117747516556134614",
+      "publishedAt": "2026-12-07T16:01:57.833000-07:00",
+      "text": "Researchers looking at triple negative breast cancer, one of the more aggressive kinds, found that matcha shrank tumors and slowed the spread of cancer cells at the right doses.That's early research, not a treatment.\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117747516556134614",
+      "source": "mastodon"
+    },
+    {
       "platform": "youtube",
       "platformLabel": "YouTube",
       "handle": "@therealjimbbq",
       "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
       "displayName": "The Healthy Pitmaster",
       "id": "yt-zk76JShwlF0",
-      "publishedAt": "2026-12-05T07:03:16-07:00",
+      "publishedAt": "2026-12-07T07:39:07-07:00",
       "text": "Ever wonder why your blood sugar creeps up even when you think you eat pretty well? Tonight Dr. Nick, a family physician in Denver, goes down to the cell: how extra calories get stored as fat, why cells start turning\u2026",
       "url": "https://www.youtube.com/watch?v=zk76JShwlF0",
       "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-5_KSTQM4cXE",
+      "publishedAt": "2026-12-07T07:12:34-07:00",
+      "text": "What does your body do with the food you eat, and why do so many of us feel tired and hungry even when we eat \"right\"? Tonight Dr. Dieter, a double board-certified physician in internal medicine and pediatrics\u2026",
+      "url": "https://www.youtube.com/watch?v=5_KSTQM4cXE",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117745386205309217",
+      "publishedAt": "2026-12-07T07:00:11.244000-07:00",
+      "text": "After you eat, most of that sugar goes into your muscles. Less muscle, smaller sponge, and your body pumps out more insulin.UCLA researchers looked at over 13,000 adults. For every 10% more muscle compared to body\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117745386205309217",
+      "source": "mastodon"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117742318737975393",
+      "publishedAt": "2026-12-06T18:00:05.408000-07:00",
+      "text": "Live now: Dr. Nick on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117742318737975393",
+      "source": "mastodon"
     },
     {
       "platform": "mastodon",
@@ -238,66 +298,6 @@
       "text": "Your own gut has been making GLP-1 all along, and it's all over the news right now. Tonight Dr. Nick, a family physician in Denver, explains what GLP-1 actually does, why hunger signals matter, and how working with\u2026",
       "url": "https://www.youtube.com/watch?v=Ujan2gWASQ8",
       "source": "youtube-rss"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117705750602269552",
-      "publishedAt": "2026-11-30T07:00:19.932000-07:00",
-      "text": "Two groups of adults with fatty liver lost about the same weight in two weeks, around 10 pounds on low carb and 9 on low calorie. If you only looked at the scale, you'd call it a tie.Inside the liver it wasn't close.\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117705750602269552",
-      "source": "mastodon"
-    },
-    {
-      "platform": "tilvids",
-      "platformLabel": "TILvids",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
-      "displayName": "The Healthy Pitmaster",
-      "id": "til-aCnRHqH8bBrjmHnEZdHyp4",
-      "publishedAt": "2026-11-30T06:29:57.165000-07:00",
-      "text": "Everybody wants low cortisol right now. Soft walks, slow yoga, calm vibes. Almost nobody is talking about sleep. Researchers at the University of Chicago put 11 healthy young men on four hours in bed a night for six\u2026",
-      "url": "https://tilvids.com/videos/watch/4df67e5c-b893-4b08-a058-cfe1eb9be281",
-      "source": "tilvids"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117702683308648903",
-      "publishedAt": "2026-11-29T18:00:16.756000-07:00",
-      "text": "Live now: Dr. Nick on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117702683308648903",
-      "source": "mastodon"
-    },
-    {
-      "platform": "tilvids",
-      "platformLabel": "TILvids",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
-      "displayName": "The Healthy Pitmaster",
-      "id": "til-3TS8kHK51251QJz3hPosth",
-      "publishedAt": "2026-11-29T06:24:43.982000-07:00",
-      "text": "Yerba mate contains theobromine, a compound shown to improve lipid profiles, reduce inflammation, and enhance vascular function. A delicious way to support your heart health naturally! Heart health and insulin\u2026",
-      "url": "https://tilvids.com/videos/watch/177019e6-9b09-475d-a965-b14a59e0bc36",
-      "source": "tilvids"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117696485371834984",
-      "publishedAt": "2026-11-28T15:44:03.720000-07:00",
-      "text": "If you take metformin and your feet have started to burn or go numb, ask your doctor to check your B12.A 2023 systematic review in Current Diabetes Reviews found metformin can lower vitamin B12 over time. Low B12 hurts\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117696485371834984",
-      "source": "mastodon"
     }
   ]
 }
