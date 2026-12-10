@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-08T23:23:10Z",
+  "generatedAt": "2026-12-10T02:44:05Z",
   "timezone": "America/Denver",
   "spots": [
     {
       "spot": 1,
       "dayOffset": 0,
       "platform": "youtube",
-      "title": "Reclaim Your Health with Dr. Dieter",
-      "url": "https://www.youtube.com/watch?v=5_KSTQM4cXE",
-      "embedUrl": "https://www.youtube.com/embed/5_KSTQM4cXE",
-      "thumbUrl": "https://i2.ytimg.com/vi/5_KSTQM4cXE/hqdefault.jpg",
+      "title": "The Science Behind FGS with Trent Tueller & Yvette Oxford, RN",
+      "url": "https://www.youtube.com/watch?v=qrwscjxTWP0",
+      "embedUrl": "https://www.youtube.com/embed/qrwscjxTWP0",
+      "thumbUrl": "https://i2.ytimg.com/vi/qrwscjxTWP0/hqdefault.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-12-08T15:15:18+00:00",
+      "publishedAt": "2026-12-09T18:14:19+00:00",
       "fallback": false
     },
     {

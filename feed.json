@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:22:58Z",
+  "generatedAt": "2026-12-10T02:43:54Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,78 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117759542240045499",
+      "publishedAt": "2026-12-09T19:00:15.194000-07:00",
+      "text": "Live now: Two Sista' Docs on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117759542240045499",
+      "source": "mastodon"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117758893021783352",
+      "publishedAt": "2026-12-09T16:15:08.917000-07:00",
+      "text": "Insulin resistance isn't only a diabetes problem. It sits under obesity and heart disease too. A systematic review also tied it to breast cancer: women with insulin resistance had a higher risk of getting it and did\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117758893021783352",
+      "source": "mastodon"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-qrwscjxTWP0",
+      "publishedAt": "2026-12-09T11:14:19-07:00",
+      "text": "Living with Type 1 diabetes, or just wondering how to better support your metabolic health? Tonight Trent Tueller is joined by Yvette Oxford, RN, Diabetes Educator, for \"The Life-Changing Protocol for Type 1 Diabetics\u2026",
+      "url": "https://www.youtube.com/watch?v=qrwscjxTWP0",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-UlgK8hlx1m4",
+      "publishedAt": "2026-12-08T20:55:29-07:00",
+      "text": "Curious about your metabolic health, or wondering what the science says about blood sugar and insulin? Join Trent Tueller for The Science Behind FGS as he walks through the research in plain English. Invite a friend or\u2026",
+      "url": "https://www.youtube.com/watch?v=UlgK8hlx1m4",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-jcMeNKKgdlQ",
+      "publishedAt": "2026-12-08T20:51:22-07:00",
+      "text": "Are you struggling with your metabolic health? Has type 2 diabetes, obesity, or heart disease touched you or someone you love? Join the Two Sista' Docs, Dr. Esther and Dr. Tiffany, as they explain how to Reclaim Your\u2026",
+      "url": "https://www.youtube.com/watch?v=jcMeNKKgdlQ",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117753879203534154",
+      "publishedAt": "2026-12-08T19:00:04.103000-07:00",
+      "text": "Live now: Trent on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117753879203534154",
+      "source": "mastodon"
+    },
     {
       "platform": "mastodon",
       "platformLabel": "Mastodon",
@@ -33,18 +105,6 @@
       "publishedAt": "2026-12-08T08:15:18-07:00",
       "text": "What does your body do with the food you eat, and why do so many of us feel tired and hungry even when we eat \"right\"? Tonight Dr. Dieter, a double board-certified physician in internal medicine and pediatrics\u2026",
       "url": "https://www.youtube.com/watch?v=5_KSTQM4cXE",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-qrwscjxTWP0",
-      "publishedAt": "2026-12-07T19:40:09-07:00",
-      "text": "Living with Type 1 diabetes, or just wondering how to better support your metabolic health? Tonight Trent Tueller is joined by Yvette Oxford, RN, Diabetes Educator, for \"The Life-Changing Protocol for Type 1 Diabetics\u2026",
-      "url": "https://www.youtube.com/watch?v=qrwscjxTWP0",
       "source": "youtube-rss"
     },
     {
@@ -238,66 +298,6 @@
       "text": "If you've been told you have prediabetes, a 2023 review of three vitamin D trials is worth knowing about. Overall, vitamin D lowered the risk of moving on to type 2 diabetes by 15% and made a return to normal blood\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117717074661266536",
       "source": "mastodon"
-    },
-    {
-      "platform": "tilvids",
-      "platformLabel": "TILvids",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
-      "displayName": "The Healthy Pitmaster",
-      "id": "til-sxgQKr472Lj1Jb1Rx1pns8",
-      "publishedAt": "2026-12-02T06:23:25.550000-07:00",
-      "text": "Did you know everyone gets a natural rise in blood sugar early in the morning? It's called the dawn phenomenon. Your body's wake-up hormones (cortisol, glucagon, adrenaline and growth hormone) tell your liver to\u2026",
-      "url": "https://tilvids.com/videos/watch/d6eb6c90-b199-4c98-95ae-8e687d79e217",
-      "source": "tilvids"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117714243317863352",
-      "publishedAt": "2026-12-01T19:00:08.474000-07:00",
-      "text": "Live now: Trent on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117714243317863352",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117713633472995104",
-      "publishedAt": "2026-12-01T16:25:02.977000-07:00",
-      "text": "First of December. Most people wait for January to commit to anything.Tiger Woods took golf seriously as a kid. Michael Jordan really locked in as a teenager. Talent mattered, but the turn came when each of them\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117713633472995104",
-      "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-vsB_z39rA64",
-      "publishedAt": "2026-12-01T07:12:37-07:00",
-      "text": "Why do so many of us feel tired and hungry no matter how much we eat? Tonight Dr. Dieter, a double board-certified physician in internal medicine and pediatrics, walks through the science in plain English: how insulin\u2026",
-      "url": "https://www.youtube.com/watch?v=vsB_z39rA64",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "tilvids",
-      "platformLabel": "TILvids",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
-      "displayName": "The Healthy Pitmaster",
-      "id": "til-exiqodRbPKNrKjdUkytyvS",
-      "publishedAt": "2026-12-01T06:33:47.940000-07:00",
-      "text": "Nearly half of kidney failure patients also have metabolic syndrome, a dangerous mix of health conditions. Learn how small, sustainable changes can reverse it. Metabolic syndrome is driven by insulin resistance, and\u2026",
-      "url": "https://tilvids.com/videos/watch/6da5985b-e28b-4713-bc59-29c7dce5815c",
-      "source": "tilvids"
     }
   ]
 }
