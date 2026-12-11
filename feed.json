@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T02:43:54Z",
+  "generatedAt": "2026-12-11T05:37:45Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,90 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-TIuTyG6JeME",
+      "publishedAt": "2026-12-10T18:45:49-07:00",
+      "text": "A young mom in Colorado can lose nearly half her paycheck to infant care, and over five years that's 11,000 hours away from her daughter. I lived the 6 a.m. to 6 p.m. grind and don't buy that it's the only way. If it\u2026",
+      "url": "https://www.youtube.com/shorts/TIuTyG6JeME",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117764967852016359",
+      "publishedAt": "2026-12-10T18:00:03.483000-07:00",
+      "text": "Live now: Pao Tovar (in Spanish) on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117764967852016359",
+      "source": "mastodon"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117764468816680200",
+      "publishedAt": "2026-12-10T15:53:08.779000-07:00",
+      "text": "Black coffee might be doing more for your blood sugar than you think.Coffee is full of chlorogenic acid. In a 2018 randomized trial, it improved insulin sensitivity in people with impaired glucose tolerance. A\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117764468816680200",
+      "source": "mastodon"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-HKb5OywKrI4",
+      "publishedAt": "2026-12-10T11:52:45-07:00",
+      "text": "Are you struggling with your metabolic health? Do you have type 2 diabetes, obesity, or heart disease, or love someone who does? Listen to Dr. Dieter explain how to Reclaim Your Health, and hear what the research says\u2026",
+      "url": "https://www.youtube.com/watch?v=HKb5OywKrI4",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-jcMeNKKgdlQ",
+      "publishedAt": "2026-12-10T09:30:00-07:00",
+      "text": "Are you struggling with your metabolic health? Has type 2 diabetes, obesity, or heart disease touched you or someone you love? Join the Two Sista' Docs, Dr. Esther and Dr. Tiffany, as they explain how to Reclaim Your\u2026",
+      "url": "https://www.youtube.com/watch?v=jcMeNKKgdlQ",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "tilvids",
+      "platformLabel": "TILvids",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
+      "displayName": "The Healthy Pitmaster",
+      "id": "til-4KbMZsn8DEgNGp7mtJNfxS",
+      "publishedAt": "2026-12-10T06:30:20.721000-07:00",
+      "text": "Most people with prediabetes have never had their vitamin D level checked. A 2023 analysis pulled three trials of about 4,000 adults with prediabetes who were given vitamin D or a placebo for around three years.\u2026",
+      "url": "https://tilvids.com/videos/watch/1e530caa-7bb8-4958-a268-e8d32e82d1e0",
+      "source": "tilvids"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-IrCN-h0mL98",
+      "publishedAt": "2026-12-09T20:54:57-07:00",
+      "text": "Do you wonder why you feel worn out and hungry, even when you are trying to do everything right? Is metabolic health a worry for you, or for someone you love, with type 2 diabetes, obesity, or heart disease in the\u2026",
+      "url": "https://www.youtube.com/watch?v=IrCN-h0mL98",
+      "source": "youtube-rss"
+    },
     {
       "platform": "mastodon",
       "platformLabel": "Mastodon",
@@ -57,18 +141,6 @@
       "publishedAt": "2026-12-08T20:55:29-07:00",
       "text": "Curious about your metabolic health, or wondering what the science says about blood sugar and insulin? Join Trent Tueller for The Science Behind FGS as he walks through the research in plain English. Invite a friend or\u2026",
       "url": "https://www.youtube.com/watch?v=UlgK8hlx1m4",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-jcMeNKKgdlQ",
-      "publishedAt": "2026-12-08T20:51:22-07:00",
-      "text": "Are you struggling with your metabolic health? Has type 2 diabetes, obesity, or heart disease touched you or someone you love? Join the Two Sista' Docs, Dr. Esther and Dr. Tiffany, as they explain how to Reclaim Your\u2026",
-      "url": "https://www.youtube.com/watch?v=jcMeNKKgdlQ",
       "source": "youtube-rss"
     },
     {
@@ -225,78 +297,6 @@
       "publishedAt": "2026-12-03T15:37:08.896000-07:00",
       "text": "Good news for coffee drinkers.Coffee is a top source of chlorogenic acid in most diets. It's also in yerba mate and fruits like apples and blueberries. Here I cover a 2023 study (Gu et al., Int J Mol Sci) where it\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117724769736080464",
-      "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-mORy74CGmpE",
-      "publishedAt": "2026-12-03T08:44:07-07:00",
-      "text": "Weight showing up for the first time in your 40s or 50s? Hot flashes, mood swings, the \"menopause belly\"? The Two Sista' Docs talk about how shifting hormones make insulin resistance worse, for women and for men, and\u2026",
-      "url": "https://www.youtube.com/watch?v=mORy74CGmpE",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-A8Cz9ypoTZI",
-      "publishedAt": "2026-12-03T07:13:46-07:00",
-      "text": "\u00bfTu cuerpo te susurra se\u00f1ales antes de que lo hagan tus an\u00e1lisis? Hoy Pao Tovar explica en espa\u00f1ol lo que dice la ciencia sobre el sistema Feel Great: c\u00f3mo la insulina y el intestino afectan tu energ\u00eda, tu peso y tu\u2026",
-      "url": "https://www.youtube.com/watch?v=A8Cz9ypoTZI",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117719905701155171",
-      "publishedAt": "2026-12-02T19:00:09.600000-07:00",
-      "text": "Live now: Two Sista' Docs on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117719905701155171",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117719193452329591",
-      "publishedAt": "2026-12-02T15:59:01.513000-07:00",
-      "text": "Science is supposed to change its mind when the evidence changes. That's the good part. The hard part is when nobody says so out loud.In this clip a doctor runs through a few: decades of fear about cholesterol, hormone\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117719193452329591",
-      "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-mivg_bjxOuk",
-      "publishedAt": "2026-12-02T08:26:38-07:00",
-      "text": "Insulin Resistance & Stroke. Trent Tueller sits down with special guest Dr. Eric Akin, a neurosurgeon, to talk about how blood sugar and insulin resistance tie into stroke risk, and what you can start doing about it\u2026",
-      "url": "https://www.youtube.com/watch?v=mivg_bjxOuk",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117717074661266536",
-      "publishedAt": "2026-12-02T07:00:11.348000-07:00",
-      "text": "If you've been told you have prediabetes, a 2023 review of three vitamin D trials is worth knowing about. Overall, vitamin D lowered the risk of moving on to type 2 diabetes by 15% and made a return to normal blood\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117717074661266536",
       "source": "mastodon"
     }
   ]
