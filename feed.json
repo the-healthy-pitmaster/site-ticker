@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:37:45Z",
+  "generatedAt": "2026-12-12T05:35:49Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,42 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117770118960048877",
+      "publishedAt": "2026-12-11T15:50:03.086000-07:00",
+      "text": "Think of your liver as a storage unit. When your body stops listening to insulin, it makes more of it, and all that extra insulin keeps telling the liver to store fat. Keep stuffing it and you get fatty liver\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117770118960048877",
+      "source": "mastodon"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117768928419721144",
+      "publishedAt": "2026-12-11T10:47:16.927000-07:00",
+      "text": "A young working mom in Colorado takes home about $3,700 a month. Infant daycare there runs about $1,750. Nearly half her paycheck.Forty-five hours a week with the commute, five years before kindergarten. Over 11,000\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117768928419721144",
+      "source": "mastodon"
+    },
+    {
+      "platform": "tilvids",
+      "platformLabel": "TILvids",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
+      "displayName": "The Healthy Pitmaster",
+      "id": "til-dHBadTz2VBnBUjSvTQ1gHe",
+      "publishedAt": "2026-12-11T06:29:35.508000-07:00",
+      "text": "CPAP machines are often associated with better cardiovascular outcomes, but how strong is the evidence? I examined a major randomized trial, a manufacturer-funded meta-analysis, and a lifestyle study that produced a\u2026",
+      "url": "https://tilvids.com/videos/watch/66fcd374-7747-4ba1-934a-fa1e3c6f7093",
+      "source": "tilvids"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -261,42 +297,6 @@
       "publishedAt": "2026-12-05T07:00:03.319000-07:00",
       "text": "Six short nights can make your body handle sugar like it's years older.UChicago researchers put 11 healthy young men on four hours in bed for six nights. Evening cortisol rose and sugar handling got worse.Cortisol\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117734061061871297",
-      "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-0mXWgEpW7n8",
-      "publishedAt": "2026-12-03T23:46:51-07:00",
-      "text": "Insulin is often called the overworked CEO of your body. What happens when it never gets a break? Today Dr. Dieter, a double board-certified physician in internal medicine and pediatrics, explains in plain English how\u2026",
-      "url": "https://www.youtube.com/watch?v=0mXWgEpW7n8",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117725333993535734",
-      "publishedAt": "2026-12-03T18:00:38.790000-07:00",
-      "text": "Live now: Pao Tovar (in Spanish) on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117725333993535734",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117724769736080464",
-      "publishedAt": "2026-12-03T15:37:08.896000-07:00",
-      "text": "Good news for coffee drinkers.Coffee is a top source of chlorogenic acid in most diets. It's also in yerba mate and fruits like apples and blueberries. Here I cover a 2023 study (Gu et al., Int J Mol Sci) where it\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117724769736080464",
       "source": "mastodon"
     }
   ]
