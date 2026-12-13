@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:35:49Z",
+  "generatedAt": "2026-12-13T04:09:22Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,30 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-NqARoPu2LDY",
+      "publishedAt": "2026-12-12T17:02:31-07:00",
+      "text": "Most of the sugar from a meal goes into your muscles. Think of them as a sponge. Less muscle, smaller sponge: sugar stays in your blood and your body pumps out more insulin. When I was sick I had an A1c of 12.2. Fixing\u2026",
+      "url": "https://www.youtube.com/shorts/NqARoPu2LDY",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117775777997922352",
+      "publishedAt": "2026-12-12T15:49:13.256000-07:00",
+      "text": "Your gut feeling about food and mood has numbers behind it now.A review pooling more than 260,000 adults found the people eating the most ultra-processed food had a 28% higher risk of depression. The more of it in the\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117775777997922352",
+      "source": "mastodon"
+    },
     {
       "platform": "mastodon",
       "platformLabel": "Mastodon",
@@ -46,6 +70,18 @@
       "text": "CPAP machines are often associated with better cardiovascular outcomes, but how strong is the evidence? I examined a major randomized trial, a manufacturer-funded meta-analysis, and a lifestyle study that produced a\u2026",
       "url": "https://tilvids.com/videos/watch/66fcd374-7747-4ba1-934a-fa1e3c6f7093",
       "source": "tilvids"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-HYMepiAoV14",
+      "publishedAt": "2026-12-10T23:54:34-07:00",
+      "text": "Tired even when you eat \"right\"? Struggling with your metabolic health, blood sugar, or your weight? Has type 2 diabetes, obesity, or heart disease touched you or someone you love? Listen to Dr. Dieter explain how to\u2026",
+      "url": "https://www.youtube.com/watch?v=HYMepiAoV14",
+      "source": "youtube-rss"
     },
     {
       "platform": "youtube",
@@ -262,42 +298,6 @@
       "text": "Ever wonder why your blood sugar creeps up even when you think you eat pretty well? Tonight Dr. Nick, a family physician in Denver, goes down to the cell: how extra calories get stored as fat, why cells start turning\u2026",
       "url": "https://www.youtube.com/watch?v=zk76JShwlF0",
       "source": "youtube-rss"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117745386205309217",
-      "publishedAt": "2026-12-07T07:00:11.244000-07:00",
-      "text": "After you eat, most of that sugar goes into your muscles. Less muscle, smaller sponge, and your body pumps out more insulin.UCLA researchers looked at over 13,000 adults. For every 10% more muscle compared to body\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117745386205309217",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117742318737975393",
-      "publishedAt": "2026-12-06T18:00:05.408000-07:00",
-      "text": "Live now: Dr. Nick on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117742318737975393",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117734061061871297",
-      "publishedAt": "2026-12-05T07:00:03.319000-07:00",
-      "text": "Six short nights can make your body handle sugar like it's years older.UChicago researchers put 11 healthy young men on four hours in bed for six nights. Evening cortisol rose and sugar handling got worse.Cortisol\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117734061061871297",
-      "source": "mastodon"
     }
   ]
 }
