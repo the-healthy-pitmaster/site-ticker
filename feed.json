@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:09:22Z",
+  "generatedAt": "2026-12-14T03:35:10Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,54 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-xRI26Xno8U0",
+      "publishedAt": "2026-12-13T19:52:00-07:00",
+      "text": "Have you been told your numbers are \"a little high\" and nobody explained why? Are metabolic health, type 2 diabetes, obesity, or heart disease on your mind, for you or someone you love? Join Dr. Nick, a family\u2026",
+      "url": "https://www.youtube.com/watch?v=xRI26Xno8U0",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117781954695252504",
+      "publishedAt": "2026-12-13T18:00:02.071000-07:00",
+      "text": "Live now: Dr. Nick on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117781954695252504",
+      "source": "mastodon"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117781589879315373",
+      "publishedAt": "2026-12-13T16:27:15.467000-07:00",
+      "text": "A hundred years ago, the big killers were infections. Clean water and sanitation did a lot to change that.Now a lot of what wears people down starts on the plate. Bread, pasta, rice and sugary snacks show up at almost\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117781589879315373",
+      "source": "mastodon"
+    },
+    {
+      "platform": "tilvids",
+      "platformLabel": "TILvids",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
+      "displayName": "The Healthy Pitmaster",
+      "id": "til-qNz8SwzZPqwjJVvzdkc6yA",
+      "publishedAt": "2026-12-13T06:27:25.467000-07:00",
+      "text": "A young mom in Colorado takes home about $3,700 a month. Infant daycare runs about $1,750. That's nearly half her paycheck, gone before she sees it. And the bigger cost is time. Over eleven thousand hours with her\u2026",
+      "url": "https://tilvids.com/videos/watch/c8dbf63c-dffb-4085-808c-381060e4d43e",
+      "source": "tilvids"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -249,54 +297,6 @@
       "publishedAt": "2026-12-08T08:15:18-07:00",
       "text": "What does your body do with the food you eat, and why do so many of us feel tired and hungry even when we eat \"right\"? Tonight Dr. Dieter, a double board-certified physician in internal medicine and pediatrics\u2026",
       "url": "https://www.youtube.com/watch?v=5_KSTQM4cXE",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-XcUBXEyTLhs",
-      "publishedAt": "2026-12-07T19:34:47-07:00",
-      "text": "Are you struggling with your metabolic health? Do you have type 2 diabetes, obesity, or heart disease, or love someone who does? Listen to Dr. Dieter explain how to Reclaim Your Health, and hear what the research says\u2026",
-      "url": "https://www.youtube.com/watch?v=XcUBXEyTLhs",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117747982768088180",
-      "publishedAt": "2026-12-07T18:00:31.671000-07:00",
-      "text": "Live now: Dr. Dieter on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117747982768088180",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117747516556134614",
-      "publishedAt": "2026-12-07T16:01:57.833000-07:00",
-      "text": "Researchers looking at triple negative breast cancer, one of the more aggressive kinds, found that matcha shrank tumors and slowed the spread of cancer cells at the right doses.That's early research, not a treatment.\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117747516556134614",
-      "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-zk76JShwlF0",
-      "publishedAt": "2026-12-07T07:39:07-07:00",
-      "text": "Ever wonder why your blood sugar creeps up even when you think you eat pretty well? Tonight Dr. Nick, a family physician in Denver, goes down to the cell: how extra calories get stored as fat, why cells start turning\u2026",
-      "url": "https://www.youtube.com/watch?v=zk76JShwlF0",
       "source": "youtube-rss"
     }
   ]
