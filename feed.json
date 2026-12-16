@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:52:57Z",
+  "generatedAt": "2026-12-16T05:46:03Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,18 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117793515497542501",
+      "publishedAt": "2026-12-15T19:00:05.908000-07:00",
+      "text": "Live now: Trent on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117793515497542501",
+      "source": "mastodon"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -285,18 +297,6 @@
       "publishedAt": "2026-12-09T11:14:19-07:00",
       "text": "Living with Type 1 diabetes, or just wondering how to better support your metabolic health? Tonight Trent Tueller is joined by Yvette Oxford, RN, Diabetes Educator, for \"The Life-Changing Protocol for Type 1 Diabetics\u2026",
       "url": "https://www.youtube.com/watch?v=qrwscjxTWP0",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-UlgK8hlx1m4",
-      "publishedAt": "2026-12-08T20:55:29-07:00",
-      "text": "Curious about your metabolic health, or wondering what the science says about blood sugar and insulin? Join Trent Tueller for The Science Behind FGS as he walks through the research in plain English. Invite a friend or\u2026",
-      "url": "https://www.youtube.com/watch?v=UlgK8hlx1m4",
       "source": "youtube-rss"
     }
   ]
