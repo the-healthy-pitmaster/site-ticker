@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:46:03Z",
+  "generatedAt": "2026-12-16T20:55:27Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -12,6 +12,30 @@
   ],
   "items": [
     {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-UlgK8hlx1m4",
+      "publishedAt": "2026-12-16T13:22:26-07:00",
+      "text": "Feel like your metabolism is working against you? Struggling with stubborn weight, blood sugar swings, or low energy that won't go away? Join Trent Tueller and special guest Dr. Ben Bikman, metabolic scientist and\u2026",
+      "url": "https://www.youtube.com/watch?v=UlgK8hlx1m4",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-HtNJOqgxoPI",
+      "publishedAt": "2026-12-15T20:50:59-07:00",
+      "text": "Wondering why your energy dips, your weight won't budge, or your blood sugar keeps creeping up? Are metabolic health, type 2 diabetes, obesity, or heart disease on your mind? Join Trent Tueller for The Science Behind\u2026",
+      "url": "https://www.youtube.com/watch?v=HtNJOqgxoPI",
+      "source": "youtube-rss"
+    },
+    {
       "platform": "mastodon",
       "platformLabel": "Mastodon",
       "handle": "@therealjimbbq@mastodon.social",
@@ -22,6 +46,18 @@
       "text": "Live now: Trent on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117793515497542501",
       "source": "mastodon"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-XcUBXEyTLhs",
+      "publishedAt": "2026-12-15T12:19:25-07:00",
+      "text": "Are you struggling with your metabolic health? Do you have type 2 diabetes, obesity, or heart disease, or love someone who does? Listen to Dr. Dieter explain how to Reclaim Your Health, and hear what the research says\u2026",
+      "url": "https://www.youtube.com/watch?v=XcUBXEyTLhs",
+      "source": "youtube-rss"
     },
     {
       "platform": "youtube",
@@ -262,42 +298,6 @@
       "text": "Most people with prediabetes have never had their vitamin D level checked. A 2023 analysis pulled three trials of about 4,000 adults with prediabetes who were given vitamin D or a placebo for around three years.\u2026",
       "url": "https://tilvids.com/videos/watch/1e530caa-7bb8-4958-a268-e8d32e82d1e0",
       "source": "tilvids"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117759542240045499",
-      "publishedAt": "2026-12-09T19:00:15.194000-07:00",
-      "text": "Live now: Two Sista' Docs on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117759542240045499",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117758893021783352",
-      "publishedAt": "2026-12-09T16:15:08.917000-07:00",
-      "text": "Insulin resistance isn't only a diabetes problem. It sits under obesity and heart disease too. A systematic review also tied it to breast cancer: women with insulin resistance had a higher risk of getting it and did\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117758893021783352",
-      "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-qrwscjxTWP0",
-      "publishedAt": "2026-12-09T11:14:19-07:00",
-      "text": "Living with Type 1 diabetes, or just wondering how to better support your metabolic health? Tonight Trent Tueller is joined by Yvette Oxford, RN, Diabetes Educator, for \"The Life-Changing Protocol for Type 1 Diabetics\u2026",
-      "url": "https://www.youtube.com/watch?v=qrwscjxTWP0",
-      "source": "youtube-rss"
     }
   ]
 }
