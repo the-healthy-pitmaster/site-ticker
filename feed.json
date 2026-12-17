@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:55:27Z",
+  "generatedAt": "2026-12-17T17:49:09Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,42 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-vtTvdszLqLM",
+      "publishedAt": "2026-12-17T09:14:55-07:00",
+      "text": "Vitamin D and prediabetes go together more than people realize. A blood level of 50 ng/mL or higher came with a much lower chance of turning into type 2 diabetes than sitting closer to 20. It made blood sugar more\u2026",
+      "url": "https://www.youtube.com/shorts/vtTvdszLqLM",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-LdfAiJ3QTz4",
+      "publishedAt": "2026-12-16T20:48:15-07:00",
+      "text": "Are you tired of feeling like your health is slipping and nobody can tell you why? Do blood sugar worries, weight struggles, or heart disease run in your family? Listen to the Two Sista' Docs, Dr. Esther and Dr.\u2026",
+      "url": "https://www.youtube.com/watch?v=LdfAiJ3QTz4",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117799178323925634",
+      "publishedAt": "2026-12-16T19:00:13.838000-07:00",
+      "text": "Live now: Two Sista' Docs on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117799178323925634",
+      "source": "mastodon"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -262,42 +298,6 @@
       "text": "Black coffee might be doing more for your blood sugar than you think.Coffee is full of chlorogenic acid. In a 2018 randomized trial, it improved insulin sensitivity in people with impaired glucose tolerance. A\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117764468816680200",
       "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-HKb5OywKrI4",
-      "publishedAt": "2026-12-10T11:52:45-07:00",
-      "text": "Are you struggling with your metabolic health? Do you have type 2 diabetes, obesity, or heart disease, or love someone who does? Listen to Dr. Dieter explain how to Reclaim Your Health, and hear what the research says\u2026",
-      "url": "https://www.youtube.com/watch?v=HKb5OywKrI4",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-jcMeNKKgdlQ",
-      "publishedAt": "2026-12-10T09:30:00-07:00",
-      "text": "Are you struggling with your metabolic health? Has type 2 diabetes, obesity, or heart disease touched you or someone you love? Join the Two Sista' Docs, Dr. Esther and Dr. Tiffany, as they explain how to Reclaim Your\u2026",
-      "url": "https://www.youtube.com/watch?v=jcMeNKKgdlQ",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "tilvids",
-      "platformLabel": "TILvids",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
-      "displayName": "The Healthy Pitmaster",
-      "id": "til-4KbMZsn8DEgNGp7mtJNfxS",
-      "publishedAt": "2026-12-10T06:30:20.721000-07:00",
-      "text": "Most people with prediabetes have never had their vitamin D level checked. A 2023 analysis pulled three trials of about 4,000 adults with prediabetes who were given vitamin D or a placebo for around three years.\u2026",
-      "url": "https://tilvids.com/videos/watch/1e530caa-7bb8-4958-a268-e8d32e82d1e0",
-      "source": "tilvids"
     }
   ]
 }

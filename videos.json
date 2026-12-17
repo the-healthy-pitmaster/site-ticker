@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-16T20:55:47Z",
+  "generatedAt": "2026-12-17T17:49:38Z",
   "timezone": "America/Denver",
   "spots": [
     {
       "spot": 1,
       "dayOffset": 0,
       "platform": "youtube",
-      "title": "Short Sleep Raised Cortisol in Just 6 Nights",
-      "url": "https://www.youtube.com/shorts/4_GUohui-zg",
-      "embedUrl": "https://www.youtube.com/embed/4_GUohui-zg",
-      "thumbUrl": "https://i1.ytimg.com/vi/4_GUohui-zg/hqdefault.jpg",
+      "title": "Vitamin D and Prediabetes: The Blood Level That Lowered Diabetes Risk",
+      "url": "https://www.youtube.com/shorts/vtTvdszLqLM",
+      "embedUrl": "https://www.youtube.com/embed/vtTvdszLqLM",
+      "thumbUrl": "https://i3.ytimg.com/vi/vtTvdszLqLM/hqdefault.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-12-14T21:05:35+00:00",
-      "fallback": true
+      "publishedAt": "2026-12-17T16:14:55+00:00",
+      "fallback": false
     },
     {
       "spot": 2,
       "dayOffset": 1,
-      "platform": "peertube",
+      "platform": "tilvids",
       "title": "She's working her tail off. But who's really getting paid?",
-      "url": "https://peertube.wtf/w/5U7U5WvrB6pqUTppwtGMQ3",
-      "embedUrl": "https://peertube.wtf/videos/embed/5U7U5WvrB6pqUTppwtGMQ3",
-      "thumbUrl": "https://peertube.wtf/lazy-static/thumbnails/48466acf-0744-4f11-8743-32fed6fb3220.jpg",
+      "url": "https://tilvids.com/videos/watch/c8dbf63c-dffb-4085-808c-381060e4d43e",
+      "embedUrl": "https://tilvids.com/videos/embed/qNz8SwzZPqwjJVvzdkc6yA",
+      "thumbUrl": "https://tilvids.com/lazy-static/thumbnails/7ae48f6c-dd72-4011-b420-2b42adf29ebd.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-12-13T13:27:25.143Z",
+      "publishedAt": "2026-12-13T13:27:25.467Z",
       "fallback": true,
       "channelUrl": "https://peertube.wtf/c/therealjimbbq_channel",
-      "source": "peertube"
+      "source": "tilvids-fill"
     },
     {
       "spot": 3,
       "dayOffset": 2,
       "platform": "x",
-      "title": "",
-      "url": "",
-      "embedUrl": "",
-      "thumbUrl": "",
-      "previewUrl": "",
-      "publishedAt": "",
-      "fallback": false
+      "title": "What if the sugar problem isn't mainly missing the gym, but overusing the chair?",
+      "url": "https://x.com/therealjimbbq/status/2098041696143487131",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2098041696143487131",
+      "thumbUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2098041475862851584/pu/img/Qa8dT0NHj2g6H9UF.jpg",
+      "previewUrl": "https://video.twimg.com/ext_tw_video/2098041475862851584/pu/vid/avc1/320x568/E7trFZcWwU9-K3KS.mp4?tag=12",
+      "publishedAt": "2026-09-10T13:31:34Z",
+      "fallback": true
     }
   ]
 }
