@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:49:09Z",
+  "generatedAt": "2026-12-18T17:34:04Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,30 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-HKb5OywKrI4",
+      "publishedAt": "2026-12-17T23:51:25-07:00",
+      "text": "Are you struggling with your metabolic health? Do you have type 2 diabetes, obesity, or heart disease, or love someone who does? Listen to Dr. Dieter explain how to Reclaim Your Health, and hear what the research says\u2026",
+      "url": "https://www.youtube.com/watch?v=HKb5OywKrI4",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-a_pXLvjSWLI",
+      "publishedAt": "2026-12-17T12:10:00-07:00",
+      "text": "Are you noticing changes in your energy, weight, or sleep that nobody has explained? Do type 2 diabetes, obesity, or heart disease run in your family? Join the Two Sista' Docs, Dr. Esther and Dr. Tiffany, as they\u2026",
+      "url": "https://www.youtube.com/watch?v=a_pXLvjSWLI",
+      "source": "youtube-rss"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -274,30 +298,6 @@
       "text": "A young mom in Colorado can lose nearly half her paycheck to infant care, and over five years that's 11,000 hours away from her daughter. I lived the 6 a.m. to 6 p.m. grind and don't buy that it's the only way. If it\u2026",
       "url": "https://www.youtube.com/shorts/TIuTyG6JeME",
       "source": "youtube-rss"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117764967852016359",
-      "publishedAt": "2026-12-10T18:00:03.483000-07:00",
-      "text": "Live now: Pao Tovar (in Spanish) on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117764967852016359",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117764468816680200",
-      "publishedAt": "2026-12-10T15:53:08.779000-07:00",
-      "text": "Black coffee might be doing more for your blood sugar than you think.Coffee is full of chlorogenic acid. In a 2018 randomized trial, it improved insulin sensitivity in people with impaired glucose tolerance. A\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117764468816680200",
-      "source": "mastodon"
     }
   ]
 }

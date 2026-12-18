@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:49:38Z",
+  "generatedAt": "2026-12-18T17:34:33Z",
   "timezone": "America/Denver",
   "spots": [
     {
@@ -12,21 +12,21 @@
       "thumbUrl": "https://i3.ytimg.com/vi/vtTvdszLqLM/hqdefault.jpg",
       "previewUrl": "",
       "publishedAt": "2026-12-17T16:14:55+00:00",
-      "fallback": false
+      "fallback": true
     },
     {
       "spot": 2,
       "dayOffset": 1,
-      "platform": "tilvids",
+      "platform": "peertube",
       "title": "She's working her tail off. But who's really getting paid?",
-      "url": "https://tilvids.com/videos/watch/c8dbf63c-dffb-4085-808c-381060e4d43e",
-      "embedUrl": "https://tilvids.com/videos/embed/qNz8SwzZPqwjJVvzdkc6yA",
-      "thumbUrl": "https://tilvids.com/lazy-static/thumbnails/7ae48f6c-dd72-4011-b420-2b42adf29ebd.jpg",
+      "url": "https://peertube.wtf/w/5U7U5WvrB6pqUTppwtGMQ3",
+      "embedUrl": "https://peertube.wtf/videos/embed/5U7U5WvrB6pqUTppwtGMQ3",
+      "thumbUrl": "https://peertube.wtf/lazy-static/thumbnails/48466acf-0744-4f11-8743-32fed6fb3220.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-12-13T13:27:25.467Z",
+      "publishedAt": "2026-12-13T13:27:25.143Z",
       "fallback": true,
       "channelUrl": "https://peertube.wtf/c/therealjimbbq_channel",
-      "source": "tilvids-fill"
+      "source": "peertube"
     },
     {
       "spot": 3,
