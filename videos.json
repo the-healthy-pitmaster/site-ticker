@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-19T16:49:22Z",
+  "generatedAt": "2026-12-20T17:04:49Z",
   "timezone": "America/Denver",
   "spots": [
     {
       "spot": 1,
       "dayOffset": 0,
       "platform": "youtube",
-      "title": "Vitamin D and Prediabetes: The Blood Level That Lowered Diabetes Risk",
-      "url": "https://www.youtube.com/shorts/vtTvdszLqLM",
-      "embedUrl": "https://www.youtube.com/embed/vtTvdszLqLM",
-      "thumbUrl": "https://i3.ytimg.com/vi/vtTvdszLqLM/hqdefault.jpg",
+      "title": "Fatty Liver: Low Carb vs Low Calorie, Which Works Better",
+      "url": "https://www.youtube.com/shorts/aBj0ffn_QPU",
+      "embedUrl": "https://www.youtube.com/embed/aBj0ffn_QPU",
+      "thumbUrl": "https://i2.ytimg.com/vi/aBj0ffn_QPU/hqdefault.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-12-17T16:14:55+00:00",
-      "fallback": true
+      "publishedAt": "2026-12-20T14:35:42+00:00",
+      "fallback": false
     },
     {
       "spot": 2,

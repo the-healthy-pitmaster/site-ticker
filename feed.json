@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:49:06Z",
+  "generatedAt": "2026-12-20T17:04:25Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,18 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-aBj0ffn_QPU",
+      "publishedAt": "2026-12-20T07:35:42-07:00",
+      "text": "Low carb and low calorie can drop the same weight and still do very different things to fatty liver. Liver fat is driven by insulin resistance, so the carbs on your plate matter more than the calorie count alone. Fatty\u2026",
+      "url": "https://www.youtube.com/shorts/aBj0ffn_QPU",
+      "source": "youtube-rss"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -285,18 +297,6 @@
       "publishedAt": "2026-12-10T23:54:34-07:00",
       "text": "Tired even when you eat \"right\"? Struggling with your metabolic health, blood sugar, or your weight? Has type 2 diabetes, obesity, or heart disease touched you or someone you love? Listen to Dr. Dieter explain how to\u2026",
       "url": "https://www.youtube.com/watch?v=HYMepiAoV14",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-TIuTyG6JeME",
-      "publishedAt": "2026-12-10T18:45:49-07:00",
-      "text": "A young mom in Colorado can lose nearly half her paycheck to infant care, and over five years that's 11,000 hours away from her daughter. I lived the 6 a.m. to 6 p.m. grind and don't buy that it's the only way. If it\u2026",
-      "url": "https://www.youtube.com/shorts/TIuTyG6JeME",
       "source": "youtube-rss"
     }
   ]
