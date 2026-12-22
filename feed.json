@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:57:13Z",
+  "generatedAt": "2026-12-22T18:59:37Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,42 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-c33lbpuyOA8",
+      "publishedAt": "2026-12-22T11:28:54-07:00",
+      "text": "Are you struggling with your metabolic health? Do you have type 2 diabetes, obesity, or heart disease, or love someone who does? Listen to Dr. Dieter explain how to Reclaim Your Health, and hear what the research says\u2026",
+      "url": "https://www.youtube.com/watch?v=c33lbpuyOA8",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-nhQYmCFkEqw",
+      "publishedAt": "2026-12-21T19:47:16-07:00",
+      "text": "Are you dealing with metabolic health issues, or worried about type 2 diabetes, obesity, or heart disease for yourself or someone close to you? Listen to Dr. Dieter explain how to Reclaim Your Health, and learn what\u2026",
+      "url": "https://www.youtube.com/watch?v=nhQYmCFkEqw",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117827253973278533",
+      "publishedAt": "2026-12-21T18:00:14.264000-07:00",
+      "text": "Live now: Dr. Dieter on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117827253973278533",
+      "source": "mastodon"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -262,42 +298,6 @@
       "text": "A young mom in Colorado takes home about $3,700 a month. Infant daycare runs about $1,750. That's nearly half her paycheck, gone before she sees it. And the bigger cost is time. Over eleven thousand hours with her\u2026",
       "url": "https://tilvids.com/videos/watch/c8dbf63c-dffb-4085-808c-381060e4d43e",
       "source": "tilvids"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-NqARoPu2LDY",
-      "publishedAt": "2026-12-12T17:02:31-07:00",
-      "text": "Most of the sugar from a meal goes into your muscles. Think of them as a sponge. Less muscle, smaller sponge: sugar stays in your blood and your body pumps out more insulin. When I was sick I had an A1c of 12.2. Fixing\u2026",
-      "url": "https://www.youtube.com/shorts/NqARoPu2LDY",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117775777997922352",
-      "publishedAt": "2026-12-12T15:49:13.256000-07:00",
-      "text": "Your gut feeling about food and mood has numbers behind it now.A review pooling more than 260,000 adults found the people eating the most ultra-processed food had a 28% higher risk of depression. The more of it in the\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117775777997922352",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117770118960048877",
-      "publishedAt": "2026-12-11T15:50:03.086000-07:00",
-      "text": "Think of your liver as a storage unit. When your body stops listening to insulin, it makes more of it, and all that extra insulin keeps telling the liver to store fat. Keep stuffing it and you get fatty liver\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117770118960048877",
-      "source": "mastodon"
     }
   ]
 }

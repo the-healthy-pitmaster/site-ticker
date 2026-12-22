@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:57:33Z",
+  "generatedAt": "2026-12-22T19:00:02Z",
   "timezone": "America/Denver",
   "spots": [
     {
@@ -17,16 +17,16 @@
     {
       "spot": 2,
       "dayOffset": 1,
-      "platform": "tilvids",
+      "platform": "peertube",
       "title": "She's working her tail off. But who's really getting paid?",
-      "url": "https://tilvids.com/videos/watch/c8dbf63c-dffb-4085-808c-381060e4d43e",
-      "embedUrl": "https://tilvids.com/videos/embed/qNz8SwzZPqwjJVvzdkc6yA",
-      "thumbUrl": "https://tilvids.com/lazy-static/thumbnails/7ae48f6c-dd72-4011-b420-2b42adf29ebd.jpg",
+      "url": "https://peertube.wtf/w/5U7U5WvrB6pqUTppwtGMQ3",
+      "embedUrl": "https://peertube.wtf/videos/embed/5U7U5WvrB6pqUTppwtGMQ3",
+      "thumbUrl": "https://peertube.wtf/lazy-static/thumbnails/48466acf-0744-4f11-8743-32fed6fb3220.jpg",
       "previewUrl": "",
-      "publishedAt": "2026-12-13T13:27:25.467Z",
+      "publishedAt": "2026-12-13T13:27:25.143Z",
       "fallback": true,
       "channelUrl": "https://peertube.wtf/c/therealjimbbq_channel",
-      "source": "tilvids-fill"
+      "source": "peertube"
     },
     {
       "spot": 3,
@@ -36,7 +36,7 @@
       "url": "https://x.com/therealjimbbq/status/2098041696143487131",
       "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2098041696143487131",
       "thumbUrl": "https://pbs.twimg.com/ext_tw_video_thumb/2098041475862851584/pu/img/Qa8dT0NHj2g6H9UF.jpg",
-      "previewUrl": "https://video.twimg.com/ext_tw_video/2098041475862851584/pu/vid/avc1/320x568/E7trFZcWwU9-K3KS.mp4?tag=12",
+      "previewUrl": "https://fred-x.global.ssl.fastly.net/ext_tw_video/2098041475862851584/pu/vid/avc1/320x568/E7trFZcWwU9-K3KS.mp4?tag=12",
       "publishedAt": "2026-09-10T13:31:34Z",
       "fallback": true
     }
