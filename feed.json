@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:59:37Z",
+  "generatedAt": "2026-12-23T18:51:57Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,18 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "mastodon",
+      "platformLabel": "Mastodon",
+      "handle": "@therealjimbbq@mastodon.social",
+      "profileUrl": "https://mastodon.social/@therealjimbbq",
+      "displayName": "The Healthy Pitmaster",
+      "id": "masto-117833151800562847",
+      "publishedAt": "2026-12-22T19:00:07.941000-07:00",
+      "text": "Live now: Trent on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
+      "url": "https://mastodon.social/@therealjimbbq/117833151800562847",
+      "source": "mastodon"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -286,18 +298,6 @@
       "text": "A hundred years ago, the big killers were infections. Clean water and sanitation did a lot to change that.Now a lot of what wears people down starts on the plate. Bread, pasta, rice and sugary snacks show up at almost\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117781589879315373",
       "source": "mastodon"
-    },
-    {
-      "platform": "tilvids",
-      "platformLabel": "TILvids",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://tilvids.com/a/therealjimbbq/video-channels",
-      "displayName": "The Healthy Pitmaster",
-      "id": "til-qNz8SwzZPqwjJVvzdkc6yA",
-      "publishedAt": "2026-12-13T06:27:25.467000-07:00",
-      "text": "A young mom in Colorado takes home about $3,700 a month. Infant daycare runs about $1,750. That's nearly half her paycheck, gone before she sees it. And the bigger cost is time. Over eleven thousand hours with her\u2026",
-      "url": "https://tilvids.com/videos/watch/c8dbf63c-dffb-4085-808c-381060e4d43e",
-      "source": "tilvids"
     }
   ]
 }
