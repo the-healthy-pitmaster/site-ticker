@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:51:57Z",
+  "generatedAt": "2026-12-24T18:32:13Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,30 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-LdfAiJ3QTz4",
+      "publishedAt": "2026-12-24T09:59:24-07:00",
+      "text": "Are you tired of feeling like your health is slipping and nobody can tell you why? Do blood sugar worries, weight struggles, or heart disease run in your family? Listen to the Two Sista' Docs, Dr. Esther and Dr.\u2026",
+      "url": "https://www.youtube.com/watch?v=LdfAiJ3QTz4",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-HfxqOQHptt8",
+      "publishedAt": "2026-12-23T20:44:29-07:00",
+      "text": "Are you tired of guessing why your energy, weight, or blood sugar feels off? Do metabolic health, type 2 diabetes, obesity, or heart disease weigh on you or someone you love? Listen to the Two Sista' Docs, Dr. Esther\u2026",
+      "url": "https://www.youtube.com/watch?v=HfxqOQHptt8",
+      "source": "youtube-rss"
+    },
     {
       "platform": "mastodon",
       "platformLabel": "Mastodon",
@@ -144,18 +168,6 @@
       "source": "youtube-rss"
     },
     {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-LdfAiJ3QTz4",
-      "publishedAt": "2026-12-16T20:48:15-07:00",
-      "text": "Are you tired of feeling like your health is slipping and nobody can tell you why? Do blood sugar worries, weight struggles, or heart disease run in your family? Listen to the Two Sista' Docs, Dr. Esther and Dr.\u2026",
-      "url": "https://www.youtube.com/watch?v=LdfAiJ3QTz4",
-      "source": "youtube-rss"
-    },
-    {
       "platform": "mastodon",
       "platformLabel": "Mastodon",
       "handle": "@therealjimbbq@mastodon.social",
@@ -285,18 +297,6 @@
       "publishedAt": "2026-12-13T18:00:02.071000-07:00",
       "text": "Live now: Dr. Nick on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117781954695252504",
-      "source": "mastodon"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117781589879315373",
-      "publishedAt": "2026-12-13T16:27:15.467000-07:00",
-      "text": "A hundred years ago, the big killers were infections. Clean water and sanitation did a lot to change that.Now a lot of what wears people down starts on the plate. Bread, pasta, rice and sugary snacks show up at almost\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117781589879315373",
       "source": "mastodon"
     }
   ]
