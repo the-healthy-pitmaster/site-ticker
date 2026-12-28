@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:55:14Z",
+  "generatedAt": "2026-12-28T22:12:28Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,30 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-LXsgqsZoGuE",
+      "publishedAt": "2026-12-28T08:21:10-07:00",
+      "text": "Are you watching your energy, weight, or blood sugar and still not getting clear answers? Do metabolic health, type 2 diabetes, obesity, or heart disease weigh on you, or on someone you love? Listen to Dr. Nick, a\u2026",
+      "url": "https://www.youtube.com/watch?v=LXsgqsZoGuE",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-Xs-lGHgzFFM",
+      "publishedAt": "2026-12-27T19:46:06-07:00",
+      "text": "Starting a new year wondering why your energy, weight, or blood sugar still feel stuck? Are metabolic health, type 2 diabetes, obesity, or heart disease weighing on you or someone you care about? Listen to Dr. Nick, a\u2026",
+      "url": "https://www.youtube.com/watch?v=Xs-lGHgzFFM",
+      "source": "youtube-rss"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -93,18 +117,6 @@
       "publishedAt": "2026-12-21T10:58:00-07:00",
       "text": "Do you wonder why you feel worn out and hungry, even when you are trying to do everything right? Is metabolic health a worry for you, or for someone you love, with type 2 diabetes, obesity, or heart disease in the\u2026",
       "url": "https://www.youtube.com/watch?v=Bo7J54-YOXA",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-LXsgqsZoGuE",
-      "publishedAt": "2026-12-20T19:46:19-07:00",
-      "text": "Are you watching your energy, weight, or blood sugar and still not getting clear answers? Do metabolic health, type 2 diabetes, obesity, or heart disease weigh on you, or on someone you love? Listen to Dr. Nick, a\u2026",
-      "url": "https://www.youtube.com/watch?v=LXsgqsZoGuE",
       "source": "youtube-rss"
     },
     {
@@ -286,18 +298,6 @@
       "text": "Have you been told your numbers are \"a little high\" and nobody explained why? Are metabolic health, type 2 diabetes, obesity, or heart disease on your mind, for you or someone you love? Join Dr. Nick, a family\u2026",
       "url": "https://www.youtube.com/watch?v=xRI26Xno8U0",
       "source": "youtube-rss"
-    },
-    {
-      "platform": "mastodon",
-      "platformLabel": "Mastodon",
-      "handle": "@therealjimbbq@mastodon.social",
-      "profileUrl": "https://mastodon.social/@therealjimbbq",
-      "displayName": "The Healthy Pitmaster",
-      "id": "masto-117781954695252504",
-      "publishedAt": "2026-12-13T18:00:02.071000-07:00",
-      "text": "Live now: Dr. Nick on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
-      "url": "https://mastodon.social/@therealjimbbq/117781954695252504",
-      "source": "mastodon"
     }
   ]
 }
