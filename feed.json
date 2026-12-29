@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:12:28Z",
+  "generatedAt": "2026-12-29T19:47:37Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,30 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-nhQYmCFkEqw",
+      "publishedAt": "2026-12-29T09:18:28-07:00",
+      "text": "Are you dealing with metabolic health issues, or worried about type 2 diabetes, obesity, or heart disease for yourself or someone close to you? Listen to Dr. Dieter explain how to Reclaim Your Health, and learn what\u2026",
+      "url": "https://www.youtube.com/watch?v=nhQYmCFkEqw",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-ipbj_XeXzqM",
+      "publishedAt": "2026-12-28T19:43:16-07:00",
+      "text": "Starting the new year feeling tired after meals, fighting cravings, or worried about type 2 diabetes, weight, or heart health for yourself or someone you love? Listen to Dr. Dieter, a double board-certified physician\u2026",
+      "url": "https://www.youtube.com/watch?v=ipbj_XeXzqM",
+      "source": "youtube-rss"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -81,18 +105,6 @@
       "publishedAt": "2026-12-22T11:28:54-07:00",
       "text": "Are you struggling with your metabolic health? Do you have type 2 diabetes, obesity, or heart disease, or love someone who does? Listen to Dr. Dieter explain how to Reclaim Your Health, and hear what the research says\u2026",
       "url": "https://www.youtube.com/watch?v=c33lbpuyOA8",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-nhQYmCFkEqw",
-      "publishedAt": "2026-12-21T19:47:16-07:00",
-      "text": "Are you dealing with metabolic health issues, or worried about type 2 diabetes, obesity, or heart disease for yourself or someone close to you? Listen to Dr. Dieter explain how to Reclaim Your Health, and learn what\u2026",
-      "url": "https://www.youtube.com/watch?v=nhQYmCFkEqw",
       "source": "youtube-rss"
     },
     {
@@ -285,18 +297,6 @@
       "publishedAt": "2026-12-14T10:15:21-07:00",
       "text": "Do you wonder why you feel worn out and hungry, even when you are trying to do everything right? Is metabolic health a worry for you, or for someone you love, with type 2 diabetes, obesity, or heart disease in the\u2026",
       "url": "https://www.youtube.com/watch?v=IrCN-h0mL98",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-xRI26Xno8U0",
-      "publishedAt": "2026-12-13T19:52:00-07:00",
-      "text": "Have you been told your numbers are \"a little high\" and nobody explained why? Are metabolic health, type 2 diabetes, obesity, or heart disease on your mind, for you or someone you love? Join Dr. Nick, a family\u2026",
-      "url": "https://www.youtube.com/watch?v=xRI26Xno8U0",
       "source": "youtube-rss"
     }
   ]
