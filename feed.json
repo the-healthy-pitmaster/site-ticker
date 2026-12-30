@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:47:37Z",
+  "generatedAt": "2026-12-30T23:32:39Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,30 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-HtNJOqgxoPI",
+      "publishedAt": "2026-12-30T11:00:16-07:00",
+      "text": "Do you notice your energy dropping after meals, followed by cravings? Are blood sugar swings or metabolic health concerns on your mind? Join Trent Tueller and special guest Shana Hussin, RD, for SPIKE. CRASH. REPEAT\u2026",
+      "url": "https://www.youtube.com/watch?v=HtNJOqgxoPI",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-MtMs02y9Bp4",
+      "publishedAt": "2026-12-29T20:53:52-07:00",
+      "text": "Are you concerned about metabolic health, type 2 diabetes, obesity, or heart disease? Would you like to hear what the science says, in plain language? Listen to Trent Tueller on The Science Behind FGS explain how to\u2026",
+      "url": "https://www.youtube.com/watch?v=MtMs02y9Bp4",
+      "source": "youtube-rss"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -216,18 +240,6 @@
       "source": "youtube-rss"
     },
     {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-HtNJOqgxoPI",
-      "publishedAt": "2026-12-15T20:50:59-07:00",
-      "text": "Wondering why your energy dips, your weight won't budge, or your blood sugar keeps creeping up? Are metabolic health, type 2 diabetes, obesity, or heart disease on your mind? Join Trent Tueller for The Science Behind\u2026",
-      "url": "https://www.youtube.com/watch?v=HtNJOqgxoPI",
-      "source": "youtube-rss"
-    },
-    {
       "platform": "mastodon",
       "platformLabel": "Mastodon",
       "handle": "@therealjimbbq@mastodon.social",
@@ -285,18 +297,6 @@
       "publishedAt": "2026-12-14T14:05:35-07:00",
       "text": "Everybody wants lower cortisol, and most people skip the fix that moves it: sleep. After six short nights, evening cortisol rose and the body handled sugar worse, which feeds insulin resistance. Protect seven hours. If\u2026",
       "url": "https://www.youtube.com/shorts/4_GUohui-zg",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-IrCN-h0mL98",
-      "publishedAt": "2026-12-14T10:15:21-07:00",
-      "text": "Do you wonder why you feel worn out and hungry, even when you are trying to do everything right? Is metabolic health a worry for you, or for someone you love, with type 2 diabetes, obesity, or heart disease in the\u2026",
-      "url": "https://www.youtube.com/watch?v=IrCN-h0mL98",
       "source": "youtube-rss"
     }
   ]
