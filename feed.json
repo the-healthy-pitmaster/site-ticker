@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:32:39Z",
+  "generatedAt": "2026-12-31T19:41:24Z",
   "timezone": "America/Denver",
   "brand": "The Healthy Pitmaster",
   "blogId": "3895705",
@@ -11,6 +11,30 @@
     "Skip empty networks; never invent posts."
   ],
   "items": [
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-HfxqOQHptt8",
+      "publishedAt": "2026-12-31T12:15:38-07:00",
+      "text": "Are you tired of guessing why your energy, weight, or blood sugar feels off? Do metabolic health, type 2 diabetes, obesity, or heart disease weigh on you or someone you love? Listen to the Two Sista' Docs, Dr. Esther\u2026",
+      "url": "https://www.youtube.com/watch?v=HfxqOQHptt8",
+      "source": "youtube-rss"
+    },
+    {
+      "platform": "youtube",
+      "platformLabel": "YouTube",
+      "handle": "@therealjimbbq",
+      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
+      "displayName": "The Healthy Pitmaster",
+      "id": "yt-Nwi23JJbr_E",
+      "publishedAt": "2026-12-30T20:54:50-07:00",
+      "text": "Have questions about metabolic health that never seem to get a clear answer? Are type 2 diabetes, obesity, or heart disease part of your story or someone close to you? Join the Two Sista' Docs, Dr. Tiffany and Dr.\u2026",
+      "url": "https://www.youtube.com/watch?v=Nwi23JJbr_E",
+      "source": "youtube-rss"
+    },
     {
       "platform": "youtube",
       "platformLabel": "YouTube",
@@ -93,18 +117,6 @@
       "publishedAt": "2026-12-24T09:59:24-07:00",
       "text": "Are you tired of feeling like your health is slipping and nobody can tell you why? Do blood sugar worries, weight struggles, or heart disease run in your family? Listen to the Two Sista' Docs, Dr. Esther and Dr.\u2026",
       "url": "https://www.youtube.com/watch?v=LdfAiJ3QTz4",
-      "source": "youtube-rss"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-HfxqOQHptt8",
-      "publishedAt": "2026-12-23T20:44:29-07:00",
-      "text": "Are you tired of guessing why your energy, weight, or blood sugar feels off? Do metabolic health, type 2 diabetes, obesity, or heart disease weigh on you or someone you love? Listen to the Two Sista' Docs, Dr. Esther\u2026",
-      "url": "https://www.youtube.com/watch?v=HfxqOQHptt8",
       "source": "youtube-rss"
     },
     {
@@ -286,18 +298,6 @@
       "text": "Live now: Dr. Dieter on my PeerTube channel. Real doctors talking about blood sugar, insulin resistance and how people are turning their health around. Watch here, no account needed\u2026",
       "url": "https://mastodon.social/@therealjimbbq/117787618100024463",
       "source": "mastodon"
-    },
-    {
-      "platform": "youtube",
-      "platformLabel": "YouTube",
-      "handle": "@therealjimbbq",
-      "profileUrl": "https://www.youtube.com/channel/UCFZpCMwcMX6EZicbuG-r6WA",
-      "displayName": "The Healthy Pitmaster",
-      "id": "yt-4_GUohui-zg",
-      "publishedAt": "2026-12-14T14:05:35-07:00",
-      "text": "Everybody wants lower cortisol, and most people skip the fix that moves it: sleep. After six short nights, evening cortisol rose and the body handled sugar worse, which feeds insulin resistance. Protect seven hours. If\u2026",
-      "url": "https://www.youtube.com/shorts/4_GUohui-zg",
-      "source": "youtube-rss"
     }
   ]
 }
